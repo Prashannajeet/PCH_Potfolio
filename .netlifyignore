@@ -1,0 +1,4 @@
+images/**
+.git/**
+.DS_Store
+*.psd

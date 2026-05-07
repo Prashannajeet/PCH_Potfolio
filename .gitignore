@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+node_modules/
+.netlify/
+images/**
+!images/
+!images/**/
+!images/README.md
+!images/**/.gitkeep

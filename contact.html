@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Prashannajeet's Portfolio</title>
+    <meta
+      name="description"
+      content="Contact Prashannajeet's Portfolio for collaborations, bookings, and photography projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="./index.html" class="brand">Prashannajeet's Portfolio</a>
+        <ul class="menu">
+          <li><a href="./index.html">Home</a></li>
+          <li class="has-dropdown">
+            <a href="./portfolio.html">Portfolio</a>
+            <ul class="dropdown">
+              <li><a href="./portfolio.html#landscape">Landscape</a></li>
+              <li><a href="./portfolio.html#portrait">Portrait</a></li>
+              <li><a href="./portfolio.html#wildlife">Wildlife</a></li>
+              <li><a href="./portfolio.html#architecture">Architecture</a></li>
+            </ul>
+          </li>
+          <li><a href="./contact.html" class="active">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero container">
+        <p class="eyebrow">Contact Us</p>
+        <h1>Let's Discuss Your Next Photography Project</h1>
+        <p class="intro">
+          Reach out for portrait sessions, wildlife expeditions, brand work, or
+          architectural documentation. I will get back with timelines and project
+          details.
+        </p>
+      </section>
+
+      <section class="container contact-layout">
+        <article class="contact-card">
+          <h2>Studio Details</h2>
+          <p>
+            Available for local and destination assignments, editorial projects,
+            and custom photo storytelling engagements.
+          </p>
+          <ul>
+            <li>Email: hello@prashannajeetportfolio.com</li>
+            <li>Phone: +91-90000-00000</li>
+            <li>Location: Kolkata, India</li>
+          </ul>
+        </article>
+
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Project inquiry" required />
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Tell me about your photography requirement..."
+            required
+          ></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 Prashannajeet's Portfolio. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="./portfolio.html">Portfolio</a>
+          <a href="./admin.html">Admin</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

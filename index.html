@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prashannajeet's Portfolio</title>
+    <meta
+      name="description"
+      content="Professional photographic portfolio for Prashannajeet featuring landscape, portrait, wildlife, and architecture collections."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="./index.html" class="brand">Prashannajeet's Portfolio</a>
+        <ul class="menu">
+          <li><a href="./index.html" class="active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="./portfolio.html">Portfolio</a>
+            <ul class="dropdown">
+              <li><a href="./portfolio.html#landscape">Landscape</a></li>
+              <li><a href="./portfolio.html#portrait">Portrait</a></li>
+              <li><a href="./portfolio.html#wildlife">Wildlife</a></li>
+              <li><a href="./portfolio.html#architecture">Architecture</a></li>
+            </ul>
+          </li>
+          <li><a href="./contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <p class="eyebrow">Photography Portfolio</p>
+        <h1>Framing Stories Through Light, Texture, and Time</h1>
+        <p class="intro">
+          A curated visual journey by Prashannajeet featuring nature, people,
+          wildlife, and urban forms with a refined editorial presentation.
+        </p>
+        <div class="hero-actions">
+          <a href="./portfolio.html" class="btn btn-primary">Explore Portfolio</a>
+          <a href="./contact.html" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </section>
+
+      <section class="categories container">
+        <article>
+          <h3>Landscape</h3>
+          <p>Open terrains, dramatic skies, and quiet horizons.</p>
+        </article>
+        <article>
+          <h3>Portrait</h3>
+          <p>Character-rich portraits that capture personality and mood.</p>
+        </article>
+        <article>
+          <h3>Wildlife</h3>
+          <p>Rare moments from the natural world, captured with patience.</p>
+        </article>
+        <article>
+          <h3>Architecture</h3>
+          <p>Geometry, symmetry, and narrative in built environments.</p>
+        </article>
+      </section>
+
+      <section class="showcase container">
+        <div class="section-heading">
+          <h2>Featured Frames</h2>
+          <p>Professional highlights from recent visual collections.</p>
+        </div>
+        <div class="grid">
+          <figure class="card card-lg">
+            <img
+              id="home-landscape-img"
+              src="./images/landscape/twilight-ridge.jpg"
+              alt="Landscape photograph titled Twilight Ridge"
+              loading="lazy" onerror="this.style.display='none'"
+            />
+            <figcaption id="home-landscape-caption">Twilight Ridge</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              id="home-portrait-img"
+              src="./images/portrait/quiet-glance.jpg"
+              alt="Portrait photograph titled Quiet Glance"
+              loading="lazy" onerror="this.style.display='none'"
+            />
+            <figcaption id="home-portrait-caption">Quiet Glance</figcaption>
+          </figure>
+          <figure class="card">
+            <img
+              id="home-wildlife-img"
+              src="./images/wildlife/wingbeat-pause.jpg"
+              alt="Wildlife photograph titled Wingbeat Pause"
+              loading="lazy" onerror="this.style.display='none'"
+            />
+            <figcaption id="home-wildlife-caption">Wingbeat Pause</figcaption>
+          </figure>
+          <figure class="card card-wide">
+            <img
+              id="home-architecture-img"
+              src="./images/architecture/city-lines.jpg"
+              alt="Architecture photograph titled City Lines"
+              loading="lazy" onerror="this.style.display='none'"
+            />
+            <figcaption id="home-architecture-caption">City Lines</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© 2026 Prashannajeet's Portfolio. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="./contact.html">Contact Us</a>
+          <a href="./admin.html">Admin</a>
+        </div>
+      </div>
+    </footer>
+    <script src="./site.js"></script>
+  </body>
+</html>
