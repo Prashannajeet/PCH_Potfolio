@@ -28,6 +28,7 @@ const uploadForm = document.getElementById("upload-form");
 const photoTitle = document.getElementById("photo-title");
 const photoCategory = document.getElementById("photo-category");
 const photoFile = document.getElementById("photo-file");
+const photoHasLogo = document.getElementById("photo-has-logo");
 const uploadStatus = document.getElementById("upload-status");
 const uploadedList = document.getElementById("uploaded-list");
 const resetEditor = document.getElementById("reset-editor");
@@ -217,6 +218,7 @@ function makeGalleryItem(photo) {
   figure.dataset.categories = categoryPath(photo.category).join(" ");
   figure.dataset.mainCategory = categoryPath(photo.category).at(-1);
   figure.dataset.collection = "uploads";
+  figure.dataset.embeddedWatermark = String(Boolean(photo.hasEmbeddedWatermark));
 
   const image = document.createElement("img");
   image.src = photo.dataUrl;
@@ -234,7 +236,11 @@ function makeGalleryItem(photo) {
   details.append(captionTitle, captionCategory);
   caption.append(details);
 
-  figure.append(image, caption);
+  const frame = document.createElement("span");
+  frame.className = "photo-frame";
+  if (photo.hasEmbeddedWatermark) frame.className += " photo-frame--embedded";
+  frame.append(image);
+  figure.append(frame, caption);
   prepareGalleryItem(figure);
   return figure;
 }
@@ -397,6 +403,7 @@ function openLightbox(item) {
   }
 
   lightboxImage.src = image.dataset.full || image.src;
+  lightboxImage.closest('.photo-frame')?.classList.toggle('photo-frame--embedded', item.dataset.embeddedWatermark === 'true');
   lightboxImage.alt = image.alt || "";
   lightboxCaption.textContent = caption ? (caption.querySelector(".photo-title")?.textContent || caption.textContent) : "";
   lightbox.classList.add("is-open");
@@ -514,6 +521,7 @@ if (uploadForm) {
         id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
         title: photoTitle.value.trim() || file.name.replace(/\.[^.]+$/, ""),
         category: photoCategory.value,
+        hasEmbeddedWatermark: Boolean(photoHasLogo?.checked),
         dataUrl: compressedDataUrl,
         createdAt: new Date().toISOString(),
       };

@@ -8,13 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = normalize_catalog(json.loads((ROOT / 'assets/portfolio.json').read_text()))
 BY_ID = {photo['id']: photo for photo in DATA}
 BRAND = json.loads((ROOT / 'assets/brand.json').read_text())
-VERSION = 'brand-20261215'
+VERSION = 'bcc-20261216'
 e = html.escape
 TAXONOMY_JSON = json.dumps(DEFINITIONS).replace('<', '\\u003c')
 BRAND_JSON = json.dumps(BRAND).replace('<', '\\u003c')
 EDITOR = (ROOT / 'partials/editor.html').read_text()
 options = ['<option value="" disabled selected>Choose the main subject</option>']
-for label, keys in [('Wildlife', ['wildlife', 'tigers', 'antelopes', 'leopards', 'elephants', 'small-cats']), ('Other subjects', ['birds', 'landscape', 'architecture', 'art', 'portrait'])]:
+for label, keys in [('Wildlife', ['wildlife'] + DEFINITIONS['wildlife_subjects']), ('Other subjects', ['birds', 'landscape', 'architecture', 'art', 'portrait'])]:
     options.append(f'<optgroup label="{label}">')
     options.extend(f'<option value="{key}">{e(CATEGORIES[key]["label"])}</option>' for key in keys)
     options.append('</optgroup>')
@@ -35,14 +35,15 @@ def image(slug, hero=False):
     other_width = round(photo['width'] * min(1, other_side / max(photo['width'], photo['height'])))
     position = photo.get('position', '50% 50%')
     sizes = '(min-width: 1000px) 52vw, 100vw' if hero else '(min-width: 1100px) 30vw, (min-width: 650px) 45vw, 90vw'
-    return f'<img src="{photo[key]}" srcset="{photo[key]} {width}w, {photo[other]} {other_width}w" sizes="{sizes}" data-full="{photo["full"]}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}" style="object-position:{e(position)}" loading="{"eager" if hero else "lazy"}" decoding="async" />'
+    mark_class = " photo-frame--embedded" if photo.get("has_embedded_watermark") else ""
+    return f'<span class="photo-frame{mark_class}"><img src="{photo[key]}" srcset="{photo[key]} {width}w, {photo[other]} {other_width}w" sizes="{sizes}" data-full="{photo["full"]}" width="{photo["width"]}" height="{photo["height"]}" alt="{e(photo["alt"])}" style="object-position:{e(position)}" loading="{"eager" if hero else "lazy"}" decoding="async" /></span>'
 
 
 def photo(slug):
     item = BY_ID[slug]
     main, primary = item['main_category'], item['primary_category']
     label = CATEGORIES[main]['label'] + (' / ' + CATEGORIES[primary]['label'] if main != primary else '')
-    return f'''<figure class="gallery-item reveal" data-photo-id="{slug}" data-categories="{' '.join(item['categories'])}" data-main-category="{main}" data-collection="{item['collection']}">{image(slug)}<figcaption><div><span class="photo-title">{e(item['title'])}</span><span class="photo-meta">{e(label)}</span></div><span class="photo-open" aria-hidden="true">View photograph</span></figcaption></figure>'''
+    return f'''<figure class="gallery-item reveal" data-photo-id="{slug}" data-embedded-watermark="{str(item.get('has_embedded_watermark', False)).lower()}" data-categories="{' '.join(item['categories'])}" data-main-category="{main}" data-collection="{item['collection']}">{image(slug)}<figcaption><div><span class="photo-title">{e(item['title'])}</span><span class="photo-meta">{e(label)}</span></div><span class="photo-open" aria-hidden="true">View photograph</span></figcaption></figure>'''
 
 
 def header(active):
@@ -69,13 +70,13 @@ def filter_button(key, label=None, level='sub', empty_aware=False):
 
 def filters():
     main = ''.join(filter_button(key, level='main') for key in MAIN_CATEGORIES)
-    wildlife = filter_button('wildlife', 'All wildlife') + ''.join(filter_button(key, empty_aware=True) for key in ['tigers', 'antelopes', 'leopards', 'elephants', 'small-cats'])
+    wildlife = filter_button('wildlife', 'All wildlife') + ''.join(filter_button(key, empty_aware=True) for key in DEFINITIONS['wildlife_subjects'])
     architecture = filter_button('architecture', 'All architecture') + filter_button('art', empty_aware=True)
     return f'''<div class="gallery-toolbar"><div class="main-category-row"><button type="button" class="filter-button all-filter is-active" data-filter="all" data-level="all" aria-pressed="true">All work<span class="filter-count" aria-hidden="true">{len(DATA)}</span></button><div class="main-categories" role="group" aria-label="Main categories">{main}</div></div><div class="subcategory-row" data-subcategory-for="wildlife" role="group" aria-label="Wildlife subcategories" hidden>{wildlife}</div><div class="subcategory-row" data-subcategory-for="architecture" role="group" aria-label="Architecture subcategories" hidden>{architecture}</div><div class="gallery-context"><p id="category-description" class="category-description">{e(DEFINITIONS['all']['description'])}</p><p class="gallery-count" id="gallery-count" aria-live="polite"></p></div></div>'''
 
 
 def page(filename, title, active, content, description):
-    document = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="{e(description)}" /><meta name="theme-color" content="#10364b" /><meta name="portfolio-release" content="{VERSION}" /><title>{e(title)} | {e(BRAND['name'])}</title><link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css?v={VERSION}" /></head><body>{header(active)}<main id="main-content">{content}{EDITOR}</main>{footer()}<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" aria-hidden="true" tabindex="-1"><div class="lightbox-top"><p>{e(BRAND['name'])}</p><button type="button" id="close-lightbox" aria-label="Close photograph viewer">Close <span aria-hidden="true">&times;</span></button></div><button type="button" class="lightbox-nav previous" id="previous-photo" aria-label="Previous photograph">Previous</button><figure class="lightbox-figure"><img alt="" id="lightbox-image" /><figcaption id="lightbox-caption"></figcaption></figure><button type="button" class="lightbox-nav next" id="next-photo" aria-label="Next photograph">Next</button><p class="lightbox-hint">Left and right keys to explore. Escape to close.</p></div><script type="application/json" id="category-definitions">{TAXONOMY_JSON}</script><script type="application/json" id="brand-definitions">{BRAND_JSON}</script><script src="./site.js?v={VERSION}"></script><script src="./gallery.js?v={VERSION}"></script><script src="./experience.js?v={VERSION}"></script></body></html>'''
+    document = f'''<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="{e(description)}" /><meta name="theme-color" content="#10364b" /><meta name="portfolio-release" content="{VERSION}" /><title>{e(title)} | {e(BRAND['name'])}</title><link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css?v={VERSION}" /></head><body>{header(active)}<main id="main-content">{content}{EDITOR}</main>{footer()}<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" aria-hidden="true" tabindex="-1"><div class="lightbox-top"><p>{e(BRAND['name'])}</p><button type="button" id="close-lightbox" aria-label="Close photograph viewer">Close <span aria-hidden="true">&times;</span></button></div><button type="button" class="lightbox-nav previous" id="previous-photo" aria-label="Previous photograph">Previous</button><figure class="lightbox-figure"><span class="photo-frame lightbox-photo-frame"><img alt="" id="lightbox-image" /></span><figcaption id="lightbox-caption"></figcaption></figure><button type="button" class="lightbox-nav next" id="next-photo" aria-label="Next photograph">Next</button><p class="lightbox-hint">Left and right keys to explore. Escape to close.</p></div><script type="application/json" id="category-definitions">{TAXONOMY_JSON}</script><script type="application/json" id="brand-definitions">{BRAND_JSON}</script><script src="./site.js?v={VERSION}"></script><script src="./gallery.js?v={VERSION}"></script><script src="./experience.js?v={VERSION}"></script></body></html>'''
     (ROOT / filename).write_text(document)
 
 

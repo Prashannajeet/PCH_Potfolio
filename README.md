@@ -41,12 +41,18 @@ demo convenience, not server-side authentication. It cannot publish changes or
 securely manage online content. Public updates must go through a reviewed build
 and deployment; do not use real account credentials in the demo editor.
 
+Optional reviewed-photo imports use `scripts/import_reviewed_photos.py` and
+require Pillow. Supply the source folder and a reviewed selection manifest;
+source originals stay outside this repository. Set the editor's existing-logo
+checkbox when uploading an already-branded photograph.
+
 ## Checks
 
 Run from the repository root:
 
 ```sh
 python3 scripts/test_portfolio_categories.py
+python3 scripts/test_photo_import.py
 node scripts/test_gallery_categories.cjs
 node scripts/test_editor_categories.cjs
 node scripts/test_experience.cjs
@@ -67,3 +73,8 @@ backups stay outside this repository.
 
 All photographs remain the property of their respective copyright owner.
 Publication in this repository does not grant permission to reuse them.
+
+The PC Photography logo is displayed at the bottom-right of website photographs
+at 50% opacity and one-third of its initial size, including the full-image viewer.
+Photographs already containing a logo or copyright mark do not receive another.
+This overlay leaves source and downloaded image pixels unchanged.

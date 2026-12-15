@@ -32,3 +32,8 @@ Place/date collections remain separate from subject categories.
 
 ## Motion and Photography
 Use a small number of deliberate reveals and crossfades. Honour reduced-motion preferences, pause the hero when it is not visible, and provide explicit slideshow controls. Full-image viewing must preserve the frame. Original photograph files and visible watermarks are not altered.
+
+The supplied PC Photography logo has a transparent watermark variant at
+assets/brand/pc-photography-watermark.png. Render it at the bottom-right of every
+website photograph at 50% opacity and one-third of the initial watermark size, including the full-image viewer. Do not add an overlay when a photograph already contains a logo or copyright mark. This is a
+website overlay, not a modification of downloaded image pixels or the originals.

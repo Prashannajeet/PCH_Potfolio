@@ -35,6 +35,7 @@ jobs:
       - name: Build photography-only site
         run: |
           python scripts/test_portfolio_categories.py
+          python scripts/test_photo_import.py
           python scripts/build_portfolio_site.py
           python scripts/build_portfolio_public.py
 

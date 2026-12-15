@@ -1,0 +1,117 @@
+{
+  "release": "bcc-20261216",
+  "new_count": 6,
+  "refresh_count": 8,
+  "entries": [
+    {
+      "source": "DM 01 BCC-2.jpg",
+      "sha256": "80e5bd69b22f204bc40cd8a7e13edbc2a41df2b6790c79075bcf8620cd9063a4",
+      "id": "into-the-sal-forest",
+      "action": "refresh"
+    },
+    {
+      "source": "DM 02 BCC-2.jpg",
+      "sha256": "d4bd85493fd036c11da37012cbd40db05576b5a009f00cb8c9d2e8a2348635d0",
+      "id": "the-approach",
+      "action": "refresh"
+    },
+    {
+      "source": "Jungle Cat LR.jpg",
+      "sha256": "45a9d92abcf1c77bba1c625017c14e05e4aa979c63c1df0a24b7cfa057a3f0b4",
+      "id": "hidden-in-the-reeds",
+      "action": "refresh"
+    },
+    {
+      "source": "Sidda 01 BCC.jpg",
+      "sha256": "a3bed2c39b6640fe550790ee10e2abcafc84aec4e7591882e678e2d6ceb91c4b",
+      "id": "through-the-reeds",
+      "action": "refresh"
+    },
+    {
+      "source": "Siddhbba Male CubLR.jpg",
+      "sha256": "e8c4a11ff57c5cb142876a3f53e2eaf846d30e36a7d2349ac034953d1103842c",
+      "id": "the-rocky-trail",
+      "action": "refresh"
+    },
+    {
+      "source": "Tara 01 BCC.jpg",
+      "sha256": "cfb3f2c53d9fdc52d4365a90fa26289c23087512f2aad801c6535e2700552007",
+      "id": "a-glance-back",
+      "action": "refresh"
+    },
+    {
+      "source": "Tiger Cub LR.jpg",
+      "sha256": "5a4a27f59660d76ebbe97f9fe515640086f257d7f797947b592ce192c9602f87",
+      "id": "on-the-forest-road",
+      "action": "refresh"
+    },
+    {
+      "source": "Tiger Sitting LR.jpg",
+      "sha256": "e23d927a32a7103f2f23721d50cf48bf5de3d9484b05cd07dea74c93fb2c1877",
+      "id": "an-unhurried-afternoon",
+      "action": "refresh"
+    },
+    {
+      "source": "DM 03 BCC LR.jpg",
+      "sha256": "60756c7f31a459a5f1d37a42e9a5fe5b645f8c2728e7ffca5ab5ec8323355dae",
+      "id": "through-the-dry-grasses",
+      "action": "add",
+      "title": "Through the dry grasses",
+      "alt": "A tiger walks towards the camera through tall dry grasses.",
+      "primary_category": "tigers"
+    },
+    {
+      "source": "Jackal 01 BCC.jpg",
+      "sha256": "d80d8f07b33be9f5bfad0cd6a9c30c3efe0ffbd1fe573a30e95143abf0050a81",
+      "id": "jackal-in-the-grass",
+      "action": "add",
+      "title": "A watchful jackal",
+      "alt": "A jackal looks towards the camera through dense dry grass.",
+      "primary_category": "jackals"
+    },
+    {
+      "source": "Jackal Pair LR.jpg",
+      "sha256": "8fa1a546106ac1a0d785c7f5e6183cc012c79d515072755f761467a2b3658e0a",
+      "id": "jackals-together",
+      "action": "add",
+      "title": "Together in the grassland",
+      "alt": "Two jackals stand close together in a sunlit grassland.",
+      "primary_category": "jackals"
+    },
+    {
+      "source": "RA LR.jpg",
+      "sha256": "ac9dbad1db66a5cf233243f5f079e7733e75e236e9f090a13ec3dc218a727b57",
+      "id": "tiger-among-the-trees",
+      "action": "add",
+      "title": "Among the forest trees",
+      "alt": "A tiger stands among tree trunks and dry branches, looking towards the camera.",
+      "primary_category": "tigers"
+    },
+    {
+      "source": "Sambhar 01 BCC.jpg",
+      "sha256": "ca03a0572457639b62535c5d2b8de8d1662c315e9b2a1033f4b64c08d4225cd5",
+      "id": "sambar-in-the-woodland",
+      "action": "add",
+      "title": "Sambar in the woodland",
+      "alt": "A sambar deer with branching antlers is seen from behind among trees and leaves.",
+      "primary_category": "deer"
+    },
+    {
+      "source": "Siddhbba Female Cub LR.jpg",
+      "sha256": "1b54aaeeba396c22c3611d4c3e717f1521c482a5841049af827a46b82b0d3502",
+      "id": "a-young-tigers-rest",
+      "action": "add",
+      "title": "A young tiger at rest",
+      "alt": "A young tiger rests on a leaf-covered forest floor beneath trees.",
+      "primary_category": "tigers"
+    }
+  ],
+  "omitted": [
+    {
+      "source": "Jungle Cat 1 LR.jpg",
+      "sha256": "cbe84bbf343df6434285d0ce43356a6f60c5dcf7fb151bdf47207a8afcd2adff",
+      "use": "Jungle Cat LR.jpg",
+      "reason": "Same frame and crop; retain the higher-quality export once."
+    }
+  ]
+}

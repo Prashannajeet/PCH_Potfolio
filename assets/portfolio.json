@@ -9,13 +9,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/the-approach-thumb.webp",
-    "medium": "./assets/photographs/the-approach-medium.webp",
-    "full": "./assets/photographs/the-approach-full.jpg",
-    "width": 6757,
-    "height": 4505,
+    "thumb": "./assets/photographs/the-approach-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/the-approach-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/the-approach-bcc-20261216-full.jpg",
+    "width": 7050,
+    "height": 4700,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "d4bd85493fd036c11da37012cbd40db05576b5a009f00cb8c9d2e8a2348635d0",
+    "has_embedded_watermark": false
   },
   {
     "id": "between-the-trees",
@@ -33,7 +35,8 @@
     "width": 8256,
     "height": 5504,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": false
   },
   {
     "id": "into-the-sal-forest",
@@ -45,13 +48,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/into-the-sal-forest-thumb.webp",
-    "medium": "./assets/photographs/into-the-sal-forest-medium.webp",
-    "full": "./assets/photographs/into-the-sal-forest-full.jpg",
-    "width": 5629,
-    "height": 3316,
+    "thumb": "./assets/photographs/into-the-sal-forest-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/into-the-sal-forest-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/into-the-sal-forest-bcc-20261216-full.jpg",
+    "width": 7268,
+    "height": 4845,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "80e5bd69b22f204bc40cd8a7e13edbc2a41df2b6790c79075bcf8620cd9063a4",
+    "has_embedded_watermark": false
   },
   {
     "id": "through-the-reeds",
@@ -63,13 +68,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/through-the-reeds-thumb.webp",
-    "medium": "./assets/photographs/through-the-reeds-medium.webp",
-    "full": "./assets/photographs/through-the-reeds-full.jpg",
+    "thumb": "./assets/photographs/through-the-reeds-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/through-the-reeds-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/through-the-reeds-bcc-20261216-full.jpg",
     "width": 12000,
     "height": 8000,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "a3bed2c39b6640fe550790ee10e2abcafc84aec4e7591882e678e2d6ceb91c4b",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-glance-back",
@@ -81,13 +88,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/a-glance-back-thumb.webp",
-    "medium": "./assets/photographs/a-glance-back-medium.webp",
-    "full": "./assets/photographs/a-glance-back-full.jpg",
-    "width": 2048,
-    "height": 1465,
+    "thumb": "./assets/photographs/a-glance-back-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/a-glance-back-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/a-glance-back-bcc-20261216-full.jpg",
+    "width": 8256,
+    "height": 5504,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "cfb3f2c53d9fdc52d4365a90fa26289c23087512f2aad801c6535e2700552007",
+    "has_embedded_watermark": false
   },
   {
     "id": "face-to-face",
@@ -105,7 +114,8 @@
     "width": 1517,
     "height": 2275,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": true
   },
   {
     "id": "the-rocky-trail",
@@ -117,13 +127,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/the-rocky-trail-thumb.webp",
-    "medium": "./assets/photographs/the-rocky-trail-medium.webp",
-    "full": "./assets/photographs/the-rocky-trail-full.jpg",
-    "width": 8256,
-    "height": 5504,
+    "thumb": "./assets/photographs/the-rocky-trail-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/the-rocky-trail-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/the-rocky-trail-bcc-20261216-full.jpg",
+    "width": 16512,
+    "height": 11008,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "e8c4a11ff57c5cb142876a3f53e2eaf846d30e36a7d2349ac034953d1103842c",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-flash-of-colour",
@@ -141,7 +153,8 @@
     "height": 3938,
     "bird_order": 26,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "hidden-in-the-reeds",
@@ -154,13 +167,15 @@
     ],
     "collection": "bandhavgarh-2026",
     "location": "Bandhavgarh",
-    "thumb": "./assets/photographs/hidden-in-the-reeds-thumb.webp",
-    "medium": "./assets/photographs/hidden-in-the-reeds-medium.webp",
-    "full": "./assets/photographs/hidden-in-the-reeds-full.jpg",
-    "width": 5379,
-    "height": 3586,
+    "thumb": "./assets/photographs/hidden-in-the-reeds-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/hidden-in-the-reeds-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/hidden-in-the-reeds-bcc-20261216-full.jpg",
+    "width": 6697,
+    "height": 4465,
     "primary_category": "small-cats",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "45a9d92abcf1c77bba1c625017c14e05e4aa979c63c1df0a24b7cfa057a3f0b4",
+    "has_embedded_watermark": false
   },
   {
     "id": "behind-the-leaves",
@@ -178,7 +193,8 @@
     "width": 5495,
     "height": 3716,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": false
   },
   {
     "id": "the-forest-path",
@@ -197,7 +213,8 @@
     "width": 4917,
     "height": 6481,
     "primary_category": "elephants",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-quiet-pause",
@@ -215,7 +232,8 @@
     "width": 6478,
     "height": 3644,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": true
   },
   {
     "id": "beneath-the-branches",
@@ -233,7 +251,8 @@
     "width": 8256,
     "height": 5504,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": true
   },
   {
     "id": "across-the-water",
@@ -251,7 +270,8 @@
     "width": 8256,
     "height": 5504,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": true
   },
   {
     "id": "leopard-in-the-canopy",
@@ -270,7 +290,8 @@
     "width": 1800,
     "height": 1200,
     "primary_category": "leopards",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": false
   },
   {
     "id": "watchful",
@@ -289,7 +310,8 @@
     "bird_order": 23,
     "position": "50% 43%",
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "forest-rest",
@@ -307,7 +329,8 @@
     "width": 1800,
     "height": 1200,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "has_embedded_watermark": false
   },
   {
     "id": "among-the-branches",
@@ -326,7 +349,8 @@
     "bird_order": 24,
     "position": "50% 45%",
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "high-perch",
@@ -345,7 +369,8 @@
     "bird_order": 25,
     "position": "50% 32%",
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "an-unhurried-afternoon",
@@ -357,13 +382,15 @@
     ],
     "collection": "archive",
     "location": "Portfolio archive",
-    "thumb": "./assets/photographs/an-unhurried-afternoon-thumb.webp",
-    "medium": "./assets/photographs/an-unhurried-afternoon-medium.webp",
-    "full": "./assets/photographs/an-unhurried-afternoon-full.jpg",
-    "width": 1800,
-    "height": 1200,
+    "thumb": "./assets/photographs/an-unhurried-afternoon-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/an-unhurried-afternoon-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/an-unhurried-afternoon-bcc-20261216-full.jpg",
+    "width": 6000,
+    "height": 4000,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "e23d927a32a7103f2f23721d50cf48bf5de3d9484b05cd07dea74c93fb2c1877",
+    "has_embedded_watermark": false
   },
   {
     "id": "on-the-forest-road",
@@ -375,13 +402,132 @@
     ],
     "collection": "archive",
     "location": "Portfolio archive",
-    "thumb": "./assets/photographs/on-the-forest-road-thumb.webp",
-    "medium": "./assets/photographs/on-the-forest-road-medium.webp",
-    "full": "./assets/photographs/on-the-forest-road-full.jpg",
-    "width": 1800,
-    "height": 1201,
+    "thumb": "./assets/photographs/on-the-forest-road-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/on-the-forest-road-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/on-the-forest-road-bcc-20261216-full.jpg",
+    "width": 6976,
+    "height": 4424,
     "primary_category": "tigers",
-    "main_category": "wildlife"
+    "main_category": "wildlife",
+    "source_sha256": "5a4a27f59660d76ebbe97f9fe515640086f257d7f797947b592ce192c9602f87",
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "through-the-dry-grasses",
+    "title": "Through the dry grasses",
+    "alt": "A tiger walks towards the camera through tall dry grasses.",
+    "primary_category": "tigers",
+    "collection": "bcc-selection",
+    "source_sha256": "60756c7f31a459a5f1d37a42e9a5fe5b645f8c2728e7ffca5ab5ec8323355dae",
+    "thumb": "./assets/photographs/through-the-dry-grasses-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/through-the-dry-grasses-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/through-the-dry-grasses-bcc-20261216-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "main_category": "wildlife",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "jackal-in-the-grass",
+    "title": "A watchful jackal",
+    "alt": "A jackal looks towards the camera through dense dry grass.",
+    "primary_category": "jackals",
+    "collection": "bcc-selection",
+    "source_sha256": "d80d8f07b33be9f5bfad0cd6a9c30c3efe0ffbd1fe573a30e95143abf0050a81",
+    "thumb": "./assets/photographs/jackal-in-the-grass-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/jackal-in-the-grass-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/jackal-in-the-grass-bcc-20261216-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "main_category": "wildlife",
+    "categories": [
+      "jackals",
+      "animals",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "jackals-together",
+    "title": "Together in the grassland",
+    "alt": "Two jackals stand close together in a sunlit grassland.",
+    "primary_category": "jackals",
+    "collection": "bcc-selection",
+    "source_sha256": "8fa1a546106ac1a0d785c7f5e6183cc012c79d515072755f761467a2b3658e0a",
+    "thumb": "./assets/photographs/jackals-together-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/jackals-together-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/jackals-together-bcc-20261216-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "main_category": "wildlife",
+    "categories": [
+      "jackals",
+      "animals",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "tiger-among-the-trees",
+    "title": "Among the forest trees",
+    "alt": "A tiger stands among tree trunks and dry branches, looking towards the camera.",
+    "primary_category": "tigers",
+    "collection": "bcc-selection",
+    "source_sha256": "ac9dbad1db66a5cf233243f5f079e7733e75e236e9f090a13ec3dc218a727b57",
+    "thumb": "./assets/photographs/tiger-among-the-trees-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/tiger-among-the-trees-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/tiger-among-the-trees-bcc-20261216-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "main_category": "wildlife",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "sambar-in-the-woodland",
+    "title": "Sambar in the woodland",
+    "alt": "A sambar deer with branching antlers is seen from behind among trees and leaves.",
+    "primary_category": "deer",
+    "collection": "bcc-selection",
+    "source_sha256": "ca03a0572457639b62535c5d2b8de8d1662c315e9b2a1033f4b64c08d4225cd5",
+    "thumb": "./assets/photographs/sambar-in-the-woodland-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/sambar-in-the-woodland-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/sambar-in-the-woodland-bcc-20261216-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "main_category": "wildlife",
+    "categories": [
+      "deer",
+      "animals",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
+  },
+  {
+    "id": "a-young-tigers-rest",
+    "title": "A young tiger at rest",
+    "alt": "A young tiger rests on a leaf-covered forest floor beneath trees.",
+    "primary_category": "tigers",
+    "collection": "bcc-selection",
+    "source_sha256": "1b54aaeeba396c22c3611d4c3e717f1521c482a5841049af827a46b82b0d3502",
+    "thumb": "./assets/photographs/a-young-tigers-rest-bcc-20261216-thumb.webp",
+    "medium": "./assets/photographs/a-young-tigers-rest-bcc-20261216-medium.webp",
+    "full": "./assets/photographs/a-young-tigers-rest-bcc-20261216-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "main_category": "wildlife",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "has_embedded_watermark": false
   },
   {
     "id": "kingfishers-pause",
@@ -400,7 +546,8 @@
     "width": 2452,
     "height": 3565,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "emerald-lookout",
@@ -419,7 +566,8 @@
     "width": 1562,
     "height": 2157,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "red-crown",
@@ -438,7 +586,8 @@
     "width": 4227,
     "height": 2773,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "hornbill-in-the-leaves",
@@ -457,7 +606,8 @@
     "width": 2331,
     "height": 3287,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "blue-in-the-branches",
@@ -476,7 +626,8 @@
     "width": 8256,
     "height": 5504,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "bark-and-feather",
@@ -495,7 +646,8 @@
     "width": 8256,
     "height": 5504,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "waterside-robin",
@@ -514,7 +666,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-branch-of-its-own",
@@ -533,7 +686,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "two-on-a-branch",
@@ -552,7 +706,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "wings-over-blue",
@@ -571,7 +726,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "stillness-in-blue",
@@ -590,7 +746,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "at-the-reedline",
@@ -609,7 +766,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "eyes-in-the-branches",
@@ -628,7 +786,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "skyward",
@@ -647,7 +806,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "a-watchful-perch",
@@ -666,7 +826,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "the-long-tailed-lookout",
@@ -685,7 +846,8 @@
     "width": 2581,
     "height": 4424,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-flash-of-gold",
@@ -704,7 +866,8 @@
     "width": 3301,
     "height": 4780,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": true
   },
   {
     "id": "quiet-company",
@@ -723,7 +886,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "sunlit-pines",
@@ -742,7 +906,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "long-legged-stillness",
@@ -761,7 +926,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "forest-kingfisher",
@@ -780,7 +946,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "a-note-in-the-canopy",
@@ -799,7 +966,8 @@
     "width": 3027,
     "height": 3651,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "white-on-still-water",
@@ -818,7 +986,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "birds",
-    "main_category": "birds"
+    "main_category": "birds",
+    "has_embedded_watermark": false
   },
   {
     "id": "bhopal-blue-arch",
@@ -836,7 +1005,8 @@
     "width": 5504,
     "height": 8256,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "bhopal-carved-detail",
@@ -854,7 +1024,8 @@
     "width": 5504,
     "height": 8256,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "bhopal-minarets",
@@ -872,7 +1043,8 @@
     "width": 5504,
     "height": 8256,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "bhopal-lake-reflection",
@@ -890,7 +1062,8 @@
     "width": 5504,
     "height": 8256,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "bhopal-palace-facade",
@@ -908,7 +1081,8 @@
     "width": 5504,
     "height": 8256,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "city-frontage",
@@ -926,7 +1100,8 @@
     "height": 4000,
     "position": "50% 50%",
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "kelpies-sculptures",
@@ -945,7 +1120,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "art",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "thames-at-dusk",
@@ -963,7 +1139,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "london-facades",
@@ -981,7 +1158,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "light-under-glass",
@@ -999,7 +1177,8 @@
     "height": 6000,
     "position": "50% 48%",
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "tower-bridge-night",
@@ -1017,7 +1196,8 @@
     "width": 6000,
     "height": 4000,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   },
   {
     "id": "after-dark",
@@ -1034,6 +1214,7 @@
     "width": 1800,
     "height": 1200,
     "primary_category": "architecture",
-    "main_category": "architecture"
+    "main_category": "architecture",
+    "has_embedded_watermark": true
   }
 ]

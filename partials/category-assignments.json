@@ -54,5 +54,11 @@
   "london-facades": "architecture",
   "light-under-glass": "architecture",
   "tower-bridge-night": "architecture",
-  "after-dark": "architecture"
+  "after-dark": "architecture",
+  "through-the-dry-grasses": "tigers",
+  "jackal-in-the-grass": "jackals",
+  "jackals-together": "jackals",
+  "tiger-among-the-trees": "tigers",
+  "sambar-in-the-woodland": "deer",
+  "a-young-tigers-rest": "tigers"
 }

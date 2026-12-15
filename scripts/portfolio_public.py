@@ -13,6 +13,7 @@ def public_files():
         '.nojekyll', 'assets/waves.svg', 'assets/portfolio.json', 'assets/categories.json',
         'template-demo/index.html', 'assets/brand.json', 'assets/brand/monogram.svg',
         'assets/brand/wordmark.svg', 'assets/brand/favicon.svg',
+        'assets/brand/pc-photography-watermark.png',
     }
     catalog = json.loads((ROOT / 'assets/portfolio.json').read_text())
     for photo in catalog:
