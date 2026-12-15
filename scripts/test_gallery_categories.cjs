@@ -17,18 +17,18 @@ const shown = () => items.filter(item => !item.hidden);
 const select = key => { const target = buttons.find(b => b.dataset.filter === key); if (target) target.click(); else { location.hash = '#' + key; windowEvents.hashchange(); } };
 assert.deepEqual(buttons.filter(b => b.dataset.level === 'main').map(b => b.dataset.filter), ['wildlife', 'birds', 'landscape', 'architecture', 'portrait']);
 assert.ok(groups.every(group => group.hidden));
-for (const [key, expected] of Object.entries({ all: 62, wildlife: 23, tigers: 17, animals: 6, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 0, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
+for (const [key, expected] of Object.entries({ all: 65, wildlife: 23, tigers: 17, animals: 6, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 3, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
   select(key);
   assert.equal(shown().length, expected, key);
   assert.equal(new Set(shown().map(item => item.dataset.photoId)).size, expected);
-  if (key === 'portrait') assert.match(empty.textContent, /human portraits/);
+  if (key === 'portrait') { assert.equal(empty.hidden, true); assert.ok(shown().every(item => item.dataset.categories === 'portrait')); }
   if (key === 'landscape') assert.match(empty.textContent, /natural scenery/);
   if (key === 'birds') assert.ok(groups.every(group => group.hidden));
   if (key === 'tigers') { assert.equal(groups[0].hidden, false); assert.equal(buttons.find(b => b.dataset.filter === 'wildlife' && b.dataset.level === 'main').states['is-active'], true); }
   if (key === 'architecture') assert.ok(shown().some(item => item.dataset.photoId === 'kelpies-sculptures'));
   if (key === 'art') assert.equal(shown()[0].dataset.photoId, 'kelpies-sculptures');
 }
-for (const [hash, expected] of Object.entries({ portraits: 0, landscapes: 0, 'other-animals': 6, sculpture: 1, naturals: 23, antilopes: 0 })) { location.hash = '#' + hash; windowEvents.hashchange(); assert.equal(shown().length, expected, hash); }
+for (const [hash, expected] of Object.entries({ portraits: 3, landscapes: 0, 'other-animals': 6, sculpture: 1, naturals: 23, antilopes: 0 })) { location.hash = '#' + hash; windowEvents.hashchange(); assert.equal(shown().length, expected, hash); }
 select('tigers');
 items.push({ dataset: { photoId: 'local-test-upload', categories: 'tigers wildlife', collection: 'uploads' }, hidden: false });
 documentEvents['portfolio:updated']();

@@ -60,17 +60,21 @@ def main():
         if any((ROOT / exported[key]).stat().st_size > 5 * 1024**2 for key in ('thumb', 'medium', 'full')):
             raise ValueError('A web derivative exceeds 5 MB: ' + ident)
         if old:
-            photo = {**old, **exported, 'source_sha256': entry['sha256'], 'has_embedded_watermark': False}
+            photo = {**old, **exported, 'source_sha256': entry['sha256'],
+                     'has_embedded_watermark': bool(entry.get('has_embedded_watermark', False))}
             old.update(normalize_catalog([photo])[0])
         else:
             photo = {'id': ident, 'title': entry['title'], 'alt': entry['alt'],
-                     'primary_category': entry['primary_category'], 'collection': 'bcc-selection',
+                     'primary_category': entry['primary_category'],
+                     'collection': entry.get('collection', selection.get('collection', 'bcc-selection')),
                      'source_sha256': entry['sha256'], **exported}
-            photo['has_embedded_watermark'] = False
+            photo['has_embedded_watermark'] = bool(entry.get('has_embedded_watermark', False))
             additions.append(normalize_catalog([photo])[0])
         print('Prepared ' + entry['action'] + ': ' + ident, flush=True)
     if additions:
-        insert = max(index for index, photo in enumerate(catalog) if photo['main_category'] == 'wildlife') + 1
+        target = selection.get('insert_after_category', additions[0]['main_category'])
+        positions = [index for index, photo in enumerate(catalog) if photo['main_category'] == target]
+        insert = max(positions) + 1 if positions else len(catalog)
         catalog[insert:insert] = additions
     catalog = normalize_catalog(catalog)
     path.write_text(json.dumps(catalog, indent=2) + '\n')

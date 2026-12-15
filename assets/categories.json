@@ -1,5 +1,5 @@
 {
-  "version": "bcc-20261216",
+  "version": "faces-20261216",
   "main_categories": [
     "wildlife",
     "birds",
@@ -78,8 +78,8 @@
     },
     "portrait": {
       "label": "Portraits",
-      "description": "Human faces, individuals and groups. People are the main subject, never animals or the orientation of the frame.",
-      "empty": "People in focus. No human portraits are published yet; animal close-ups remain in Wildlife or Birds.",
+      "description": "Human portraits and everyday stories, from close expressions to people at work.",
+      "empty": "No human portraits match this selection.",
       "parent": null,
       "selectable": true
     },
@@ -104,10 +104,14 @@
     "bcc-selection": {
       "label": "New wildlife photographs",
       "description": "A new selection of tiger, jackal and deer photographs. Each remains in its own Wildlife subject group."
+    },
+    "portrait-studies": {
+      "label": "Portrait studies",
+      "description": "Faces, expressions and people at work. Human portraits in their everyday surroundings."
     }
   },
   "all": {
-    "description": "A considered collection of wildlife, birdlife and built spaces. Choose one of five main categories, then explore its available subjects."
+    "description": "A considered collection of wildlife, birdlife, built spaces and human portraits. Choose one of five main categories, then explore its available subjects."
   },
   "wildlife_subjects": [
     "tigers",

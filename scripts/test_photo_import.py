@@ -38,7 +38,9 @@ class ImportTests(unittest.TestCase):
         before = set(json.loads((ROOT / 'tests/fixtures/pre-bcc-ids.json').read_text()))
         added = {entry['id'] for entry in SELECTION['entries'] if entry['action'] == 'add'}
         current = {photo['id'] for photo in CATALOG}
-        self.assertEqual(current, before | added)
+        all_additions = {entry['id'] for path in (ROOT / 'partials/photo-imports').glob('*.json')
+                         for entry in json.loads(path.read_text())['entries'] if entry['action'] == 'add'}
+        self.assertEqual(current, before | all_additions)
         self.assertEqual(len(CATALOG), len(current))
         self.assertEqual(len(added), 6)
 
@@ -88,11 +90,23 @@ class ImportTests(unittest.TestCase):
         assignments = json.loads((ROOT / 'partials/watermark-assignments.json').read_text())
         for photo in CATALOG:
             self.assertEqual(photo['has_embedded_watermark'], assignments[photo['id']])
-        self.assertEqual(sum(assignments.values()), 22)
+        self.assertEqual(sum(assignments.values()), 25)
         self.assertTrue(assignments['kingfishers-pause'])
         self.assertFalse(assignments['jackals-together'])
         self.assertIn('.photo-frame--embedded::after{content:none;display:none}', (ROOT / 'styles.css').read_text())
         self.assertIn("item.dataset.embeddedWatermark === 'true'", (ROOT / 'site.js').read_text())
+
+    def test_portraits_are_three_unique_reviewed_people_photographs(self):
+        selection = json.loads((ROOT / 'partials/photo-imports/faces-20261216.json').read_text())
+        portraits = [photo for photo in CATALOG if photo['main_category'] == 'portrait']
+        self.assertEqual({photo['id'] for photo in portraits}, {entry['id'] for entry in selection['entries']})
+        self.assertEqual(len(portraits), 3)
+        self.assertEqual(len({photo['source_sha256'] for photo in portraits}), 3)
+        self.assertEqual(len(selection['omitted']), 2)
+        for photo in portraits:
+            self.assertEqual(photo['categories'], ['portrait'])
+            self.assertTrue(photo['has_embedded_watermark'])
+        self.assertFalse({entry['sha256'] for entry in selection['omitted']} & {photo.get('source_sha256') for photo in CATALOG})
 
 
 if __name__ == '__main__':

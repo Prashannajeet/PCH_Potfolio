@@ -60,5 +60,8 @@
   "london-facades": true,
   "light-under-glass": true,
   "tower-bridge-night": true,
-  "after-dark": true
+  "after-dark": true,
+  "quiet-expression-portrait": true,
+  "food-stall-portrait": true,
+  "tea-maker-portrait": true
 }

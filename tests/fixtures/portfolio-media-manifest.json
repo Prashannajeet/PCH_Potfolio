@@ -876,5 +876,44 @@
     "width": 1800,
     "height": 1200,
     "has_embedded_watermark": true
+  },
+  {
+    "id": "quiet-expression-portrait",
+    "title": "A quiet expression",
+    "alt": "A black-and-white portrait of a person wearing a cap, with eyes lowered.",
+    "collection": "portrait-studies",
+    "source_sha256": "bed541d0b3da260f8ac7f0796d70df179940ca0c12204d1a1461b9e9fd7b4918",
+    "thumb": "./assets/photographs/quiet-expression-portrait-faces-20261216-thumb.webp",
+    "medium": "./assets/photographs/quiet-expression-portrait-faces-20261216-medium.webp",
+    "full": "./assets/photographs/quiet-expression-portrait-faces-20261216-full.jpg",
+    "width": 2968,
+    "height": 1979,
+    "has_embedded_watermark": true
+  },
+  {
+    "id": "food-stall-portrait",
+    "title": "At the food stall",
+    "alt": "A food vendor stands behind cooking pans and trays at a brightly lit stall.",
+    "collection": "portrait-studies",
+    "source_sha256": "6584d8ced24ad6e0bc80677115a1917a779c39d86f5f4ca0241b450f537a6db7",
+    "thumb": "./assets/photographs/food-stall-portrait-faces-20261216-thumb.webp",
+    "medium": "./assets/photographs/food-stall-portrait-faces-20261216-medium.webp",
+    "full": "./assets/photographs/food-stall-portrait-faces-20261216-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "has_embedded_watermark": true
+  },
+  {
+    "id": "tea-maker-portrait",
+    "title": "The tea maker",
+    "alt": "A tea vendor works beside a steaming pot with one arm raised.",
+    "collection": "portrait-studies",
+    "source_sha256": "485f40bbdd3f7ac0d9f85b5e0a6e05d4920c5642efbb6146eee556370dcf1a69",
+    "thumb": "./assets/photographs/tea-maker-portrait-faces-20261216-thumb.webp",
+    "medium": "./assets/photographs/tea-maker-portrait-faces-20261216-medium.webp",
+    "full": "./assets/photographs/tea-maker-portrait-faces-20261216-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "has_embedded_watermark": true
   }
 ]

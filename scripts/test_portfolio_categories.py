@@ -17,8 +17,8 @@ class CategoryTests(unittest.TestCase):
         self.assertEqual(MAIN_CATEGORIES, ['wildlife', 'birds', 'landscape', 'architecture', 'portrait'])
 
     def test_main_category_counts(self):
-        self.assertEqual(Counter(p['main_category'] for p in self.catalog), {'wildlife': 23, 'birds': 27, 'architecture': 12})
-        self.assertEqual(len(self.catalog), 62)
+        self.assertEqual(Counter(p['main_category'] for p in self.catalog), {'wildlife': 23, 'birds': 27, 'architecture': 12, 'portrait': 3})
+        self.assertEqual(len(self.catalog), 65)
 
     def test_one_main_category_per_photo(self):
         for photo in self.catalog:
@@ -34,7 +34,11 @@ class CategoryTests(unittest.TestCase):
         self.assertEqual(Counter(p['primary_category'] for p in self.catalog if p['main_category'] == 'wildlife'), {'tigers': 17, 'leopards': 1, 'elephants': 1, 'small-cats': 1, 'jackals': 2, 'deer': 1})
 
     def test_portraits_and_landscapes_have_no_animal_photos(self):
-        self.assertFalse(any(set(p['categories']) & {'portrait', 'landscape'} for p in self.catalog))
+        portraits = [p for p in self.catalog if p['main_category'] == 'portrait']
+        self.assertEqual(len(portraits), 3)
+        for photo in portraits:
+            self.assertEqual(photo['categories'], ['portrait'])
+        self.assertFalse(any('landscape' in p['categories'] for p in self.catalog))
 
     def test_old_tiger_tags_cannot_return(self):
         p = normalize_catalog([{'id': 'the-approach', 'categories': ['wildlife', 'portrait']}])[0]

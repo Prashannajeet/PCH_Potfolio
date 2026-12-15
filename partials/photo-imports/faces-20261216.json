@@ -1,0 +1,52 @@
+{
+  "release": "faces-20261216",
+  "collection": "portrait-studies",
+  "new_count": 3,
+  "refresh_count": 0,
+  "entries": [
+    {
+      "source": "Scotland_Person 01.jpg",
+      "sha256": "bed541d0b3da260f8ac7f0796d70df179940ca0c12204d1a1461b9e9fd7b4918",
+      "id": "quiet-expression-portrait",
+      "action": "add",
+      "title": "A quiet expression",
+      "alt": "A black-and-white portrait of a person wearing a cap, with eyes lowered.",
+      "primary_category": "portrait",
+      "has_embedded_watermark": true
+    },
+    {
+      "source": "Food Seller 01.jpg",
+      "sha256": "6584d8ced24ad6e0bc80677115a1917a779c39d86f5f4ca0241b450f537a6db7",
+      "id": "food-stall-portrait",
+      "action": "add",
+      "title": "At the food stall",
+      "alt": "A food vendor stands behind cooking pans and trays at a brightly lit stall.",
+      "primary_category": "portrait",
+      "has_embedded_watermark": true
+    },
+    {
+      "source": "Tea Seller 01-2.jpg",
+      "sha256": "485f40bbdd3f7ac0d9f85b5e0a6e05d4920c5642efbb6146eee556370dcf1a69",
+      "id": "tea-maker-portrait",
+      "action": "add",
+      "title": "The tea maker",
+      "alt": "A tea vendor works beside a steaming pot with one arm raised.",
+      "primary_category": "portrait",
+      "has_embedded_watermark": true
+    }
+  ],
+  "omitted": [
+    {
+      "source": "Pakoda Seller 01.jpg",
+      "sha256": "6c0a93a59cc9c2f131a0445c036d3a948f3a10bd480ebb29f2c57275910e1da1",
+      "use": "Food Seller 01.jpg",
+      "reason": "Duplicate composition and crop; retain the less-compressed source once."
+    },
+    {
+      "source": "Tea Seller 01.jpg",
+      "sha256": "1ef3a215f463444d2a88b0698aaca4de18900fde5de8cca543c21bd35465c2bf",
+      "use": "Tea Seller 01-2.jpg",
+      "reason": "Alternate export of the same tea-maker photograph; retain the clearer edited version."
+    }
+  ]
+}
