@@ -1,14 +1,79 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contact Us | Prashannajeet's Portfolio</title>
-    <meta http-equiv="refresh" content="0; url=./index.html#contact" />
-    <link rel="canonical" href="./index.html#contact" />
-    <script>window.location.replace('./index.html#contact');</script>
-  </head>
-  <body>
-    <p>Redirecting to <a href="./index.html#contact">Contact Us</a>...</p>
-  </body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="Contact Prashannajeet Photography at prashannajeet@gmail.com for photography projects, prints and image enquiries." /><meta name="theme-color" content="#10364b" /><meta name="portfolio-release" content="brand-20261215" /><title>Contact Us | Prashannajeet Photography</title><link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg" /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="./styles.css?v=brand-20261215" /></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><a class="brand" href="./index.html" aria-label="Prashannajeet Photography home"><img class="brand-mark" src="./assets/brand/monogram.svg" width="46" height="46" alt="" /><span class="brand-wordmark"><span id="site-title">Prashannajeet</span><span class="brand-role">Photography</span></span></a><nav class="menu" aria-label="Main navigation"><a href="./index.html">Home</a><a href="./portfolio.html">Portfolio</a><a href="./contact.html" aria-current="page">Contact Us</a></nav></header><main id="main-content"><section class="contact-page content-width"><div class="reveal"><p class="eyebrow">Contact us</p><h1>Every photograph<br />begins with<br /><em>a conversation.</em></h1><p>Have a photography project in mind, a print enquiry, or a photograph you would like to discuss?</p><a class="button primary" href="mailto:prashannajeet@gmail.com">Write to Prashannajeet</a><p class="contact-direct">prashannajeet@gmail.com</p></div><div class="contact-photo reveal"><img src="./assets/photographs/white-on-still-water-medium.webp" srcset="./assets/photographs/white-on-still-water-medium.webp 1400w, ./assets/photographs/white-on-still-water-full.jpg 2560w" sizes="(min-width: 1000px) 52vw, 100vw" data-full="./assets/photographs/white-on-still-water-full.jpg" width="6000" height="4000" alt="A white wading bird stands above its reflection in calm water." style="object-position:50% 45%" loading="eager" decoding="async" /><p>White on still water / Birds</p></div></section><section class="contact content-width reveal" id="contact"><div><p class="eyebrow">A conversation starts here</p><h2 id="contact-heading">Let&rsquo;s make something worth keeping.</h2><p>Photography projects, prints and image enquiries.</p></div><div class="contact-action"><a id="contact-email" class="contact-address" href="mailto:prashannajeet@gmail.com">prashannajeet@gmail.com</a><p>A direct conversation. An individual perspective.</p></div></section><section class="site-editor" id="site-editor" hidden>
+        <div class="editor-heading">
+          <p class="eyebrow">Local Admin Module</p>
+          <h2>Edit Site</h2>
+          <p>
+            Update text and upload portfolio images locally. Changes are saved
+            in this browser for demo review.
+          </p>
+        </div>
+
+        <form class="editor-panel editor-auth" id="login-form">
+          <h3>Admin Login</h3>
+          <p class="login-footnote">
+            Enter the admin User ID and password to unlock editing tools.
+          </p>
+
+          <label for="admin-user">User ID</label>
+          <input id="admin-user" type="text" autocomplete="username" required />
+
+          <label for="admin-password">Password</label>
+          <input id="admin-password" type="password" autocomplete="current-password" required />
+
+          <button type="submit" class="button primary">Unlock Editor</button>
+          <p class="editor-status" id="login-status" aria-live="polite"></p>
+        </form>
+
+        <div class="editor-tools" id="editor-tools" hidden>
+          <div class="editor-toolbar">
+            <p>Editor unlocked for this browser session.</p>
+            <button type="button" class="button secondary compact" id="logout-editor">Logout</button>
+          </div>
+
+          <div class="editor-grid">
+            <form class="editor-panel" id="content-form">
+              <h3>Site Text</h3>
+              <label for="editor-title">Title</label>
+              <input id="editor-title" type="text" value="Prashannajeet" />
+
+              <label for="editor-intro">Intro</label>
+              <textarea id="editor-intro" rows="4">An eye for the extraordinary. A little patience. Stories found in the places where nature leads.</textarea>
+
+              <label for="editor-contact-heading">Contact Heading</label>
+              <input id="editor-contact-heading" type="text" value="Discuss a photography project" />
+
+              <label for="editor-email">Contact Email</label>
+              <input id="editor-email" type="email" value="prashannajeet@gmail.com" />
+
+              <button type="submit" class="button primary">Apply Text</button>
+            </form>
+
+            <form class="editor-panel" id="upload-form">
+              <h3>Upload Photo</h3>
+              <label for="photo-title">Photo Title</label>
+              <input id="photo-title" type="text" placeholder="Example: Forest Light" required />
+
+              <label for="photo-category">Category</label>
+              <select id="photo-category" aria-describedby="photo-category-help" required>
+                <option value="" disabled selected>Choose the main subject</option><optgroup label="Wildlife"><option value="wildlife">Wildlife</option><option value="tigers">Tigers</option><option value="antelopes">Antelopes</option><option value="leopards">Leopards</option><option value="elephants">Elephants</option><option value="small-cats">Small cats</option></optgroup><optgroup label="Other subjects"><option value="birds">Birds</option><option value="landscape">Landscape</option><option value="architecture">Architecture</option><option value="art">Art &amp; landmarks</option><option value="portrait">Portraits</option></optgroup>
+              </select>
+              <p class="category-help" id="photo-category-help">Choose the main subject. Portraits are people only; animal close-ups belong under Wildlife.</p>
+
+              <label for="photo-file">Image File</label>
+              <input id="photo-file" type="file" accept="image/*" required />
+
+              <button type="submit" class="button primary">Upload Photo</button>
+              <p class="editor-status" id="upload-status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="editor-panel uploaded-panel">
+            <div class="uploaded-header">
+              <h3>Uploaded Portfolio Photos</h3>
+              <button type="button" class="button secondary compact" id="reset-editor">Reset Demo</button>
+            </div>
+            <div class="uploaded-list" id="uploaded-list"></div>
+          </div>
+        </div>
+      </section>
+</main><footer class="site-footer"><div class="footer-brand"><img src="./assets/brand/monogram.svg" width="52" height="52" alt="" /><div><a class="footer-name" href="./index.html">Prashannajeet Photography</a><p>The world, unhurried.</p></div></div><div class="footer-links"><a href="./portfolio.html">Explore the work</a><a href="mailto:prashannajeet@gmail.com">Email Prashannajeet</a><a href="#main-content">Back to top</a></div><p class="copyright">&copy; 2026 Prashannajeet Photography. All photographs reserved.</p><p class="footer-note">Wildlife &middot; Birds &middot; Landscape &middot; Architecture &middot; Portraits</p></footer><div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer" aria-hidden="true" tabindex="-1"><div class="lightbox-top"><p>Prashannajeet Photography</p><button type="button" id="close-lightbox" aria-label="Close photograph viewer">Close <span aria-hidden="true">&times;</span></button></div><button type="button" class="lightbox-nav previous" id="previous-photo" aria-label="Previous photograph">Previous</button><figure class="lightbox-figure"><img alt="" id="lightbox-image" /><figcaption id="lightbox-caption"></figcaption></figure><button type="button" class="lightbox-nav next" id="next-photo" aria-label="Next photograph">Next</button><p class="lightbox-hint">Left and right keys to explore. Escape to close.</p></div><script type="application/json" id="category-definitions">{"version": "brand-20261215", "main_categories": ["wildlife", "birds", "landscape", "architecture", "portrait"], "categories": {"wildlife": {"label": "Wildlife", "description": "Wild animals in their habitats. Explore animal groups below. Bird photographs have their own main category.", "parent": null, "selectable": true}, "tigers": {"label": "Tigers", "description": "Tiger encounters, from close details to wider habitat studies.", "parent": "wildlife", "selectable": true}, "antelopes": {"label": "Antelopes", "description": "Antelope photographs belong within Wildlife.", "empty": "No antelope photographs are published yet.", "parent": "wildlife", "selectable": true}, "animals": {"label": "Other wildlife", "description": "Leopards, elephants and smaller wild cats, excluding tigers and birds.", "parent": "wildlife", "selectable": false}, "leopards": {"label": "Leopards", "description": "Leopards photographed in their natural surroundings.", "parent": "animals", "selectable": true}, "elephants": {"label": "Elephants", "description": "Elephant photographs and encounters.", "parent": "animals", "selectable": true}, "small-cats": {"label": "Small cats", "description": "Smaller wild cats, distinct from tigers and leopards.", "parent": "animals", "selectable": true}, "birds": {"label": "Birds", "description": "Birdlife on the wing, among the branches and beside the water. A collection in its own right.", "parent": null, "selectable": true}, "landscape": {"label": "Landscape", "description": "Natural scenery is the main subject: mountains, forests, water and open land.", "empty": "A space for natural scenery. No landscape photographs are published yet; wildlife habitat views remain with their animal subjects.", "parent": null, "selectable": true}, "architecture": {"label": "Architecture", "description": "The built world: buildings, bridges, interiors, cityscapes and sculptural landmarks. Public art is identified in its own subcategory.", "parent": null, "selectable": true}, "art": {"label": "Art & landmarks", "description": "Public sculpture and artistic landmarks, presented within the Architecture collection rather than Wildlife.", "parent": "architecture", "selectable": true}, "portrait": {"label": "Portraits", "description": "Human faces, individuals and groups. People are the main subject, never animals or the orientation of the frame.", "empty": "People in focus. No human portraits are published yet; animal close-ups remain in Wildlife or Birds.", "parent": null, "selectable": true}}, "collections": {"bandhavgarh-2026": {"label": "Bandhavgarh 2026", "description": "A field collection from Bandhavgarh. Place and date are separate from the five main subject categories."}}, "all": {"description": "A considered collection of wildlife, birdlife and built spaces. Choose one of five main categories, then explore its available subjects."}}</script><script type="application/json" id="brand-definitions">{"name": "Prashannajeet Photography", "wordmark": "Prashannajeet", "descriptor": "Photography", "email": "prashannajeet@gmail.com", "tagline": "The world, unhurried.", "palette": {"prussian": "#10364b", "deep": "#092536", "paper": "#f6f7f8", "blush": "#e8d9de", "slate": "#526773"}, "type": {"display": "Cormorant Garamond", "body": "Manrope"}}</script><script src="./site.js?v=brand-20261215"></script><script src="./gallery.js?v=brand-20261215"></script><script src="./experience.js?v=brand-20261215"></script></body></html>

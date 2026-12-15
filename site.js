@@ -39,12 +39,36 @@ const editorTools = document.getElementById("editor-tools");
 const logoutEditor = document.getElementById("logout-editor");
 const siteEditor = document.getElementById("site-editor");
 
+const categoryDefinitions = JSON.parse(document.getElementById("category-definitions")?.textContent || "{}");
+const brandDefinitions = JSON.parse(document.getElementById("brand-definitions")?.textContent || "{}");
 const categoryLabels = {
-  landscape: "Landscape",
-  portrait: "Portrait",
+  landscape: "Landscapes",
+  portrait: "Portraits",
   wildlife: "Wildlife",
+  birds: "Birds",
   architecture: "Architecture",
+  tigers: "Tigers",
+  animals: "Other Animals",
+  art: "Art & Sculpture",
+  ...Object.fromEntries(Object.entries(categoryDefinitions.categories || {}).map(([key, info]) => [key, info.label])),
 };
+
+function categoryPath(primary) {
+  const path = [];
+  while (primary && !path.includes(primary)) {
+    path.push(primary);
+    primary = categoryDefinitions.categories?.[primary]?.parent || null;
+  }
+  return path;
+}
+
+function updateCategoryHelp() {
+  const help = document.getElementById("photo-category-help");
+  if (help) help.textContent = categoryDefinitions.categories?.[photoCategory?.value]?.description || "Choose the main subject. Portraits are people only; animal close-ups belong under Wildlife.";
+}
+
+photoCategory?.addEventListener("change", updateCategoryHelp);
+updateCategoryHelp();
 
 function readJson(key, fallback) {
   try {
@@ -76,11 +100,17 @@ function getDefaultContent() {
 }
 
 function getSavedContent() {
-  return { ...getDefaultContent(), ...readJson(CONTENT_KEY, {}) };
+  const saved = readJson(CONTENT_KEY, {});
+  const defaults = getDefaultContent();
+  if (brandDefinitions.wordmark && saved.title === "Prashannajeet's Portfolio") saved.title = brandDefinitions.wordmark;
+  if (brandDefinitions.email && saved.email === "hello@prashannajeetportfolio.com") saved.email = brandDefinitions.email;
+  if (["A cinematic portfolio for wildlife, landscapes, architecture, and expressive portrait studies.", "An eye for the extraordinary. A little patience. Stories found in the places where nature leads."].includes(saved.intro)) saved.intro = defaults.intro;
+  return { ...defaults, ...saved };
 }
 
 function getSavedPhotos() {
-  return readJson(PHOTOS_KEY, []);
+  const photos = readJson(PHOTOS_KEY, []);
+  return Array.isArray(photos) ? photos.filter((photo) => photo && categoryLabels[photo.category] && typeof photo.dataUrl === "string" && photo.dataUrl.startsWith("data:image/")) : [];
 }
 
 function renderSiteTitle(value) {
@@ -88,23 +118,8 @@ function renderSiteTitle(value) {
     return;
   }
 
-  const title = value.trim() || "Prashannajeet's Portfolio";
-  const portfolioIndex = title.toLowerCase().lastIndexOf("portfolio");
-
-  siteTitle.replaceChildren();
-
-  if (portfolioIndex > 0) {
-    const firstLine = title.slice(0, portfolioIndex).trim();
-    const secondLine = title.slice(portfolioIndex).trim();
-    siteTitle.append(
-      document.createTextNode(firstLine),
-      document.createElement("br"),
-      document.createTextNode(secondLine),
-    );
-    return;
-  }
-
-  siteTitle.textContent = title;
+  const title = value.trim() || brandDefinitions.wordmark || "Prashannajeet";
+  siteTitle.textContent = title === "Prashannajeet's Portfolio" ? "Prashannajeet" : title;
 }
 
 function hashPassword(value) {
@@ -199,13 +214,25 @@ function makeGalleryItem(photo) {
   const figure = document.createElement("figure");
   figure.className = "gallery-item uploaded-item";
   figure.dataset.uploadId = photo.id;
+  figure.dataset.categories = categoryPath(photo.category).join(" ");
+  figure.dataset.mainCategory = categoryPath(photo.category).at(-1);
+  figure.dataset.collection = "uploads";
 
   const image = document.createElement("img");
   image.src = photo.dataUrl;
   image.alt = `${categoryLabels[photo.category] || "Portfolio"} image ${photo.title}`;
 
   const caption = document.createElement("figcaption");
-  caption.textContent = photo.title;
+  const captionTitle = document.createElement("span");
+  captionTitle.className = "photo-title";
+  captionTitle.textContent = photo.title;
+  const captionCategory = document.createElement("span");
+  captionCategory.className = "photo-meta";
+  const main = figure.dataset.mainCategory;
+  captionCategory.textContent = categoryLabels[main] + (main !== photo.category ? ` / ${categoryLabels[photo.category]}` : "");
+  const details = document.createElement("div");
+  details.append(captionTitle, captionCategory);
+  caption.append(details);
 
   figure.append(image, caption);
   prepareGalleryItem(figure);
@@ -227,12 +254,13 @@ function renderUploadedPhotos() {
 
   const photos = getSavedPhotos();
   photos.forEach((photo) => {
-    const collection = document.getElementById(photo.category);
-    const grid = collection ? collection.querySelector(".gallery-grid") : null;
+    const grid = document.querySelector(".album-intro") ? null : document.getElementById("portfolio-grid");
     if (grid) {
       grid.appendChild(makeGalleryItem(photo));
     }
   });
+
+  document.dispatchEvent(new Event("portfolio:updated"));
 
   if (!uploadedList) {
     return;
@@ -262,6 +290,25 @@ function renderUploadedPhotos() {
     const category = document.createElement("span");
     category.textContent = categoryLabels[photo.category] || photo.category;
     details.append(title, category);
+
+    const categorySelect = document.createElement("select");
+    categorySelect.className = "photo-category-edit";
+    categorySelect.dataset.categoryId = photo.id;
+    categorySelect.setAttribute("aria-label", `Category for ${photo.title}`);
+    if (!categoryDefinitions.categories?.[photo.category]?.selectable) {
+      const legacy = document.createElement("option");
+      legacy.value = photo.category;
+      legacy.textContent = `${categoryLabels[photo.category] || photo.category}: choose a subject`;
+      categorySelect.appendChild(legacy);
+    }
+    Object.entries(categoryDefinitions.categories || {}).filter(([, info]) => info.selectable).forEach(([key, info]) => {
+      const option = document.createElement("option");
+      option.value = key;
+      option.textContent = info.label;
+      categorySelect.appendChild(option);
+    });
+    categorySelect.value = photo.category;
+    details.appendChild(categorySelect);
 
     const deleteButton = document.createElement("button");
     deleteButton.type = "button";
@@ -349,11 +396,14 @@ function openLightbox(item) {
     return;
   }
 
-  lightboxImage.src = image.src;
+  lightboxImage.src = image.dataset.full || image.src;
   lightboxImage.alt = image.alt || "";
-  lightboxCaption.textContent = caption ? caption.textContent : "";
+  lightboxCaption.textContent = caption ? (caption.querySelector(".photo-title")?.textContent || caption.textContent) : "";
   lightbox.classList.add("is-open");
   lightbox.setAttribute("aria-hidden", "false");
+  document.body.classList.add("lightbox-active");
+  lightbox.dataset.currentId = item.dataset.photoId || item.dataset.uploadId || "";
+  lightbox.dispatchEvent(new CustomEvent("photograph:opened", { detail: { item } }));
   closeButton.focus();
 }
 
@@ -364,11 +414,14 @@ function closeLightbox() {
 
   lightbox.classList.remove("is-open");
   lightbox.setAttribute("aria-hidden", "true");
-  lightboxImage.src = "";
+  lightboxImage.removeAttribute("src");
+  document.body.classList.remove("lightbox-active");
+  lightbox.dispatchEvent(new Event("photograph:closed"));
 }
 
 document.querySelectorAll(".gallery-item").forEach(prepareGalleryItem);
 
+const initialContent = getDefaultContent();
 applyContent(getSavedContent());
 renderUploadedPhotos();
 syncEditorVisibility();
@@ -421,7 +474,10 @@ if (contentForm) {
       email: editorEmail.value.trim() || "hello@prashannajeetportfolio.com",
     };
 
-    writeJson(CONTENT_KEY, content);
+    if (!writeJson(CONTENT_KEY, content)) {
+      uploadStatus.textContent = "Text could not be saved. Check browser storage and try again.";
+      return;
+    }
     applyContent(content);
   });
 }
@@ -443,8 +499,17 @@ if (uploadForm) {
 
     uploadStatus.textContent = "Compressing and adding photo...";
 
+    if (!categoryDefinitions.categories?.[photoCategory.value]?.selectable) {
+      uploadStatus.textContent = "Choose a main subject category. If the list is out of date, refresh this page.";
+      return;
+    }
+
     try {
       const compressedDataUrl = await compressImage(file);
+      if (!isEditorUnlocked()) {
+        setEditorUnlocked(false);
+        return;
+      }
       const photo = {
         id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
         title: photoTitle.value.trim() || file.name.replace(/\.[^.]+$/, ""),
@@ -461,6 +526,7 @@ if (uploadForm) {
       }
 
       uploadForm.reset();
+      updateCategoryHelp();
       renderUploadedPhotos();
       uploadStatus.textContent = "Photo added to the portfolio section.";
     } catch (error) {
@@ -471,6 +537,22 @@ if (uploadForm) {
 }
 
 if (uploadedList) {
+  uploadedList.addEventListener("change", (event) => {
+    const select = event.target.closest("[data-category-id]");
+    if (!select || !categoryDefinitions.categories?.[select.value]?.selectable) return;
+    if (!isEditorUnlocked()) {
+      setEditorUnlocked(false);
+      return;
+    }
+    const photos = getSavedPhotos().map((photo) => photo.id === select.dataset.categoryId ? { ...photo, category: select.value } : photo);
+    if (!writeJson(PHOTOS_KEY, photos)) {
+      uploadStatus.textContent = "The category could not be saved. Check browser storage and try again.";
+      renderUploadedPhotos();
+      return;
+    }
+    renderUploadedPhotos();
+    uploadStatus.textContent = "Photo category updated for this browser.";
+  });
   uploadedList.addEventListener("click", (event) => {
     const button = event.target.closest("[data-delete-id]");
     if (!button) {
@@ -497,7 +579,7 @@ if (resetEditor) {
 
     localStorage.removeItem(CONTENT_KEY);
     localStorage.removeItem(PHOTOS_KEY);
-    applyContent(getDefaultContent());
+    applyContent(initialContent);
     renderUploadedPhotos();
     if (uploadStatus) {
       uploadStatus.textContent = "Demo editor reset.";

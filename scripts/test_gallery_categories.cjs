@@ -1,0 +1,38 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const definitions = JSON.parse(fs.readFileSync('assets/categories.json', 'utf8'));
+const catalog = JSON.parse(fs.readFileSync('assets/portfolio.json', 'utf8'));
+const items = catalog.map(photo => ({ dataset: { photoId: photo.id, categories: photo.categories.join(' '), collection: photo.collection }, hidden: false }));
+const documentEvents = {}, windowEvents = {};
+function button(key, level) { const states = {}; const badge = {}; return { dataset: { filter: key, level, emptyAware: level === 'sub' ? 'true' : undefined }, states, badge, classList: { toggle: (name, value) => { states[name] = value; } }, querySelector: () => badge, setAttribute() {}, addEventListener(name, fn) { this[name] = fn; } }; }
+const buttons = [button('all', 'all'), ...definitions.main_categories.map(key => button(key, 'main')), ...['wildlife', 'tigers', 'antelopes', 'leopards', 'elephants', 'small-cats', 'architecture', 'art'].map(key => button(key, 'sub'))];
+const groups = ['wildlife', 'architecture'].map(key => ({ dataset: { subcategoryFor: key }, hidden: true }));
+const count = {}, empty = {}, description = {};
+const nodes = { 'portfolio-grid': { querySelectorAll: () => items }, 'gallery-count': count, 'gallery-empty': empty, 'category-description': description, 'category-definitions': { textContent: JSON.stringify(definitions) }, 'portfolio': { scrollIntoView() {} } };
+const location = { hash: '' };
+const document = { querySelectorAll: selector => selector === '.filter-button' ? buttons : selector === '[data-subcategory-for]' ? groups : items, getElementById: id => nodes[id] || null, addEventListener: (name, fn) => { documentEvents[name] = fn; } };
+vm.runInNewContext(fs.readFileSync('gallery.js', 'utf8'), { document, window: { addEventListener: (name, fn) => { windowEvents[name] = fn; } }, location });
+const shown = () => items.filter(item => !item.hidden);
+const select = key => { const target = buttons.find(b => b.dataset.filter === key); if (target) target.click(); else { location.hash = '#' + key; windowEvents.hashchange(); } };
+assert.deepEqual(buttons.filter(b => b.dataset.level === 'main').map(b => b.dataset.filter), ['wildlife', 'birds', 'landscape', 'architecture', 'portrait']);
+assert.ok(groups.every(group => group.hidden));
+for (const [key, expected] of Object.entries({ all: 56, wildlife: 17, tigers: 14, animals: 3, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 0, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
+  select(key);
+  assert.equal(shown().length, expected, key);
+  assert.equal(new Set(shown().map(item => item.dataset.photoId)).size, expected);
+  if (key === 'portrait') assert.match(empty.textContent, /human portraits/);
+  if (key === 'landscape') assert.match(empty.textContent, /natural scenery/);
+  if (key === 'birds') assert.ok(groups.every(group => group.hidden));
+  if (key === 'tigers') { assert.equal(groups[0].hidden, false); assert.equal(buttons.find(b => b.dataset.filter === 'wildlife' && b.dataset.level === 'main').states['is-active'], true); }
+  if (key === 'architecture') assert.ok(shown().some(item => item.dataset.photoId === 'kelpies-sculptures'));
+  if (key === 'art') assert.equal(shown()[0].dataset.photoId, 'kelpies-sculptures');
+}
+for (const [hash, expected] of Object.entries({ portraits: 0, landscapes: 0, 'other-animals': 3, sculpture: 1, naturals: 17, antilopes: 0 })) { location.hash = '#' + hash; windowEvents.hashchange(); assert.equal(shown().length, expected, hash); }
+select('tigers');
+items.push({ dataset: { photoId: 'local-test-upload', categories: 'tigers wildlife', collection: 'uploads' }, hidden: false });
+documentEvents['portfolio:updated']();
+assert.equal(shown().length, 15);
+select('wildlife');assert.equal(shown().length, 18);
+select('birds');assert.equal(shown().length, 27);
+console.log('Passed: five main categories, nested wildlife filters, independent Birds, counts, empty states, collection links, aliases and local uploads.');

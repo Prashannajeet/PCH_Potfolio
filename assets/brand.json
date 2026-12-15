@@ -1,0 +1,9 @@
+{
+  "name": "Prashannajeet Photography",
+  "wordmark": "Prashannajeet",
+  "descriptor": "Photography",
+  "email": "prashannajeet@gmail.com",
+  "tagline": "The world, unhurried.",
+  "palette": {"prussian": "#10364b", "deep": "#092536", "paper": "#f6f7f8", "blush": "#e8d9de", "slate": "#526773"},
+  "type": {"display": "Cormorant Garamond", "body": "Manrope"}
+}

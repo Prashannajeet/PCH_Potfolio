@@ -1,5 +1,10 @@
 .DS_Store
 *.log
+__pycache__/
+*.pyc
+backend/.venv/
+backend/db.sqlite3
+backend/media/
 node_modules/
 .netlify/
 images/**
@@ -7,3 +12,22 @@ images/**
 !images/**/
 !images/README.md
 !images/**/.gitkeep
+/photography-site/
+
+# This checkout shares a workspace with private reviews and unrelated apps.
+/output/
+/photo_review/
+/deployment-package/
+/*.zip
+/backend/
+/frontend/
+/gis-platform/
+/wildlife-journal/
+/docs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*

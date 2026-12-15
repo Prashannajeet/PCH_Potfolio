@@ -27,10 +27,21 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build photography-only site
+        run: |
+          python scripts/test_portfolio_categories.py
+          python scripts/build_portfolio_site.py
+          python scripts/build_portfolio_public.py
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "."
+          path: "photography-site"
 
       - name: Deploy to GitHub Pages
         id: deployment

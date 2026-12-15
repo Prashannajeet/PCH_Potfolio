@@ -1,0 +1,1039 @@
+[
+  {
+    "id": "the-approach",
+    "title": "The approach",
+    "alt": "A tiger steps towards the camera through the dry forest.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/the-approach-thumb.webp",
+    "medium": "./assets/photographs/the-approach-medium.webp",
+    "full": "./assets/photographs/the-approach-full.jpg",
+    "width": 6757,
+    "height": 4505,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "between-the-trees",
+    "title": "Between the trees",
+    "alt": "A tiger pauses beside a tree in the Bandhavgarh forest.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/between-the-trees-thumb.webp",
+    "medium": "./assets/photographs/between-the-trees-medium.webp",
+    "full": "./assets/photographs/between-the-trees-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "into-the-sal-forest",
+    "title": "Into the forest",
+    "alt": "A tiger emerges along a leaf-covered forest passage.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/into-the-sal-forest-thumb.webp",
+    "medium": "./assets/photographs/into-the-sal-forest-medium.webp",
+    "full": "./assets/photographs/into-the-sal-forest-full.jpg",
+    "width": 5629,
+    "height": 3316,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "through-the-reeds",
+    "title": "Through the reeds",
+    "alt": "A tiger walks forward through tall green reeds.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/through-the-reeds-thumb.webp",
+    "medium": "./assets/photographs/through-the-reeds-medium.webp",
+    "full": "./assets/photographs/through-the-reeds-full.jpg",
+    "width": 12000,
+    "height": 8000,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "a-glance-back",
+    "title": "A glance back",
+    "alt": "A tigress looks towards the camera among trees and dry grasses.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/a-glance-back-thumb.webp",
+    "medium": "./assets/photographs/a-glance-back-medium.webp",
+    "full": "./assets/photographs/a-glance-back-full.jpg",
+    "width": 2048,
+    "height": 1465,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "face-to-face",
+    "title": "Face to face",
+    "alt": "A close portrait of a tiger looking directly into the lens.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/face-to-face-thumb.webp",
+    "medium": "./assets/photographs/face-to-face-medium.webp",
+    "full": "./assets/photographs/face-to-face-full.jpg",
+    "width": 1517,
+    "height": 2275,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "the-rocky-trail",
+    "title": "The rocky trail",
+    "alt": "A young tiger crosses a pale rocky trail beside green vegetation.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/the-rocky-trail-thumb.webp",
+    "medium": "./assets/photographs/the-rocky-trail-medium.webp",
+    "full": "./assets/photographs/the-rocky-trail-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "a-flash-of-colour",
+    "title": "A flash of colour",
+    "alt": "A long-tailed bird rests on a branch against bright green leaves.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/a-flash-of-colour-thumb.webp",
+    "medium": "./assets/photographs/a-flash-of-colour-medium.webp",
+    "full": "./assets/photographs/a-flash-of-colour-full.jpg",
+    "width": 5907,
+    "height": 3938,
+    "bird_order": 26,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "hidden-in-the-reeds",
+    "title": "Hidden in the reeds",
+    "alt": "A small cat peers through a dense patch of tall reeds.",
+    "categories": [
+      "small-cats",
+      "animals",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/hidden-in-the-reeds-thumb.webp",
+    "medium": "./assets/photographs/hidden-in-the-reeds-medium.webp",
+    "full": "./assets/photographs/hidden-in-the-reeds-full.jpg",
+    "width": 5379,
+    "height": 3586,
+    "primary_category": "small-cats",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "behind-the-leaves",
+    "title": "Behind the leaves",
+    "alt": "A tiger watches through a screen of green leaves.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/behind-the-leaves-thumb.webp",
+    "medium": "./assets/photographs/behind-the-leaves-medium.webp",
+    "full": "./assets/photographs/behind-the-leaves-full.jpg",
+    "width": 5495,
+    "height": 3716,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "the-forest-path",
+    "title": "The forest path",
+    "alt": "An elephant walks towards the camera along a forest path.",
+    "categories": [
+      "elephants",
+      "animals",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/the-forest-path-thumb.webp",
+    "medium": "./assets/photographs/the-forest-path-medium.webp",
+    "full": "./assets/photographs/the-forest-path-full.jpg",
+    "width": 4917,
+    "height": 6481,
+    "primary_category": "elephants",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "a-quiet-pause",
+    "title": "A quiet pause",
+    "alt": "A tiger rests beside a tree and looks into the green forest.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/a-quiet-pause-thumb.webp",
+    "medium": "./assets/photographs/a-quiet-pause-medium.webp",
+    "full": "./assets/photographs/a-quiet-pause-full.jpg",
+    "width": 6478,
+    "height": 3644,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "beneath-the-branches",
+    "title": "Beneath the branches",
+    "alt": "A tiger walks between a fallen branch and a standing tree.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/beneath-the-branches-thumb.webp",
+    "medium": "./assets/photographs/beneath-the-branches-medium.webp",
+    "full": "./assets/photographs/beneath-the-branches-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "across-the-water",
+    "title": "Across the water",
+    "alt": "A tiger moves along the far bank of a pond in warm forest light.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "bandhavgarh-2026",
+    "location": "Bandhavgarh",
+    "thumb": "./assets/photographs/across-the-water-thumb.webp",
+    "medium": "./assets/photographs/across-the-water-medium.webp",
+    "full": "./assets/photographs/across-the-water-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "leopard-in-the-canopy",
+    "title": "Leopard in the canopy",
+    "alt": "A leopard stands on a branch among green leaves.",
+    "categories": [
+      "leopards",
+      "animals",
+      "wildlife"
+    ],
+    "collection": "archive",
+    "location": "Portfolio archive",
+    "thumb": "./assets/photographs/leopard-in-the-canopy-thumb.webp",
+    "medium": "./assets/photographs/leopard-in-the-canopy-medium.webp",
+    "full": "./assets/photographs/leopard-in-the-canopy-full.jpg",
+    "width": 1800,
+    "height": 1200,
+    "primary_category": "leopards",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "watchful",
+    "title": "Watchful",
+    "alt": "A crested bird of prey perches among green leaves.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "location": "Birdlife",
+    "thumb": "./assets/photographs/watchful-thumb.webp",
+    "medium": "./assets/photographs/watchful-medium.webp",
+    "full": "./assets/photographs/watchful-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "bird_order": 23,
+    "position": "50% 43%",
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "forest-rest",
+    "title": "Forest rest",
+    "alt": "A tiger rests on a rock in the shade of the forest.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "archive",
+    "location": "Portfolio archive",
+    "thumb": "./assets/photographs/forest-rest-thumb.webp",
+    "medium": "./assets/photographs/forest-rest-medium.webp",
+    "full": "./assets/photographs/forest-rest-full.jpg",
+    "width": 1800,
+    "height": 1200,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "among-the-branches",
+    "title": "Among the branches",
+    "alt": "A grey heron rests among green leaves and tangled branches.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "location": "Birdlife",
+    "thumb": "./assets/photographs/among-the-branches-thumb.webp",
+    "medium": "./assets/photographs/among-the-branches-medium.webp",
+    "full": "./assets/photographs/among-the-branches-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "bird_order": 24,
+    "position": "50% 45%",
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "high-perch",
+    "title": "High perch",
+    "alt": "A vulture rests on a bare branch against a blue sky.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "location": "Birdlife",
+    "thumb": "./assets/photographs/high-perch-thumb.webp",
+    "medium": "./assets/photographs/high-perch-medium.webp",
+    "full": "./assets/photographs/high-perch-full.jpg",
+    "width": 4000,
+    "height": 6000,
+    "bird_order": 25,
+    "position": "50% 32%",
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "an-unhurried-afternoon",
+    "title": "An unhurried afternoon",
+    "alt": "A tiger yawns while resting on the sandy forest floor.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "archive",
+    "location": "Portfolio archive",
+    "thumb": "./assets/photographs/an-unhurried-afternoon-thumb.webp",
+    "medium": "./assets/photographs/an-unhurried-afternoon-medium.webp",
+    "full": "./assets/photographs/an-unhurried-afternoon-full.jpg",
+    "width": 1800,
+    "height": 1200,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "on-the-forest-road",
+    "title": "On the forest road",
+    "alt": "A tiger walks along a pale forest road.",
+    "categories": [
+      "tigers",
+      "wildlife"
+    ],
+    "collection": "archive",
+    "location": "Portfolio archive",
+    "thumb": "./assets/photographs/on-the-forest-road-thumb.webp",
+    "medium": "./assets/photographs/on-the-forest-road-medium.webp",
+    "full": "./assets/photographs/on-the-forest-road-full.jpg",
+    "width": 1800,
+    "height": 1201,
+    "primary_category": "tigers",
+    "main_category": "wildlife"
+  },
+  {
+    "id": "kingfishers-pause",
+    "title": "Kingfisher's pause",
+    "alt": "A blue-and-orange kingfisher rests on a slender diagonal perch.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 0,
+    "location": "Birdlife",
+    "position": "50% 50%",
+    "thumb": "./assets/photographs/kingfishers-pause-thumb.webp",
+    "medium": "./assets/photographs/kingfishers-pause-medium.webp",
+    "full": "./assets/photographs/kingfishers-pause-full.jpg",
+    "width": 2452,
+    "height": 3565,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "emerald-lookout",
+    "title": "Emerald lookout",
+    "alt": "A green bird with a golden head rests beside a vertical twig.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 1,
+    "location": "Bandhavgarh",
+    "position": "50% 27%",
+    "thumb": "./assets/photographs/emerald-lookout-thumb.webp",
+    "medium": "./assets/photographs/emerald-lookout-medium.webp",
+    "full": "./assets/photographs/emerald-lookout-full.jpg",
+    "width": 1562,
+    "height": 2157,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "red-crown",
+    "title": "Red crown",
+    "alt": "A green bird with a red crown grips the side of a tree.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 2,
+    "location": "Birdlife",
+    "position": "55% 40%",
+    "thumb": "./assets/photographs/red-crown-thumb.webp",
+    "medium": "./assets/photographs/red-crown-medium.webp",
+    "full": "./assets/photographs/red-crown-full.jpg",
+    "width": 4227,
+    "height": 2773,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "hornbill-in-the-leaves",
+    "title": "Among the leaves",
+    "alt": "A black-and-white hornbill with a pale bill rests among green leaves.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 3,
+    "location": "Bandhavgarh",
+    "position": "45% 28%",
+    "thumb": "./assets/photographs/hornbill-in-the-leaves-thumb.webp",
+    "medium": "./assets/photographs/hornbill-in-the-leaves-medium.webp",
+    "full": "./assets/photographs/hornbill-in-the-leaves-full.jpg",
+    "width": 2331,
+    "height": 3287,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "blue-in-the-branches",
+    "title": "Blue in the branches",
+    "alt": "A small blue-and-orange bird perches on a branch in soft woodland light.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 4,
+    "location": "Bandhavgarh",
+    "position": "62% 43%",
+    "thumb": "./assets/photographs/blue-in-the-branches-thumb.webp",
+    "medium": "./assets/photographs/blue-in-the-branches-medium.webp",
+    "full": "./assets/photographs/blue-in-the-branches-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "bark-and-feather",
+    "title": "Bark and feather",
+    "alt": "A red-crowned woodpecker clings to a tree trunk among green leaves.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 5,
+    "location": "Bandhavgarh",
+    "position": "55% 40%",
+    "thumb": "./assets/photographs/bark-and-feather-thumb.webp",
+    "medium": "./assets/photographs/bark-and-feather-medium.webp",
+    "full": "./assets/photographs/bark-and-feather-full.jpg",
+    "width": 8256,
+    "height": 5504,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "waterside-robin",
+    "title": "At the golden waterline",
+    "alt": "A dark blue-and-orange bird stands at a sunlit waterline.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 6,
+    "location": "Birdlife",
+    "position": "54% 48%",
+    "thumb": "./assets/photographs/waterside-robin-thumb.webp",
+    "medium": "./assets/photographs/waterside-robin-medium.webp",
+    "full": "./assets/photographs/waterside-robin-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "a-branch-of-its-own",
+    "title": "A branch of its own",
+    "alt": "A blue-and-orange bird rests on an upright branch against soft foliage.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 7,
+    "location": "Birdlife",
+    "position": "55% 40%",
+    "thumb": "./assets/photographs/a-branch-of-its-own-thumb.webp",
+    "medium": "./assets/photographs/a-branch-of-its-own-medium.webp",
+    "full": "./assets/photographs/a-branch-of-its-own-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "two-on-a-branch",
+    "title": "Two on a branch",
+    "alt": "Two grey birds share a bare branch against an open blue sky.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 8,
+    "location": "Birdlife",
+    "position": "50% 38%",
+    "thumb": "./assets/photographs/two-on-a-branch-thumb.webp",
+    "medium": "./assets/photographs/two-on-a-branch-medium.webp",
+    "full": "./assets/photographs/two-on-a-branch-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "wings-over-blue",
+    "title": "Wings over blue",
+    "alt": "A dark waterbird flies with wings stretched against a blue sky.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 9,
+    "location": "Birdlife",
+    "position": "60% 45%",
+    "thumb": "./assets/photographs/wings-over-blue-thumb.webp",
+    "medium": "./assets/photographs/wings-over-blue-medium.webp",
+    "full": "./assets/photographs/wings-over-blue-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "stillness-in-blue",
+    "title": "Stillness in blue",
+    "alt": "A dark waterbird stands upright beside blue water.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 10,
+    "location": "Birdlife",
+    "position": "45% 55%",
+    "thumb": "./assets/photographs/stillness-in-blue-thumb.webp",
+    "medium": "./assets/photographs/stillness-in-blue-medium.webp",
+    "full": "./assets/photographs/stillness-in-blue-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "at-the-reedline",
+    "title": "At the reedline",
+    "alt": "A streaked brown waterbird waits among reeds at the water edge.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 11,
+    "location": "Birdlife",
+    "position": "53% 52%",
+    "thumb": "./assets/photographs/at-the-reedline-thumb.webp",
+    "medium": "./assets/photographs/at-the-reedline-medium.webp",
+    "full": "./assets/photographs/at-the-reedline-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "eyes-in-the-branches",
+    "title": "Eyes in the branches",
+    "alt": "A small owl rests among bare branches against blue sky.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 12,
+    "location": "Birdlife",
+    "position": "52% 53%",
+    "thumb": "./assets/photographs/eyes-in-the-branches-thumb.webp",
+    "medium": "./assets/photographs/eyes-in-the-branches-medium.webp",
+    "full": "./assets/photographs/eyes-in-the-branches-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "skyward",
+    "title": "Skyward",
+    "alt": "A flock of ducks flies above trees with wings spread.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 13,
+    "location": "Birdlife",
+    "position": "75% 40%",
+    "thumb": "./assets/photographs/skyward-thumb.webp",
+    "medium": "./assets/photographs/skyward-medium.webp",
+    "full": "./assets/photographs/skyward-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "a-watchful-perch",
+    "title": "A watchful perch",
+    "alt": "A brown-headed bird with a white throat and red bill waits above water.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 14,
+    "location": "Birdlife",
+    "position": "52% 60%",
+    "thumb": "./assets/photographs/a-watchful-perch-thumb.webp",
+    "medium": "./assets/photographs/a-watchful-perch-medium.webp",
+    "full": "./assets/photographs/a-watchful-perch-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "the-long-tailed-lookout",
+    "title": "The long-tailed lookout",
+    "alt": "A long-tailed brown, black, and white bird perches against pale blue sky.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 15,
+    "location": "Birdlife",
+    "position": "50% 32%",
+    "thumb": "./assets/photographs/the-long-tailed-lookout-thumb.webp",
+    "medium": "./assets/photographs/the-long-tailed-lookout-medium.webp",
+    "full": "./assets/photographs/the-long-tailed-lookout-full.jpg",
+    "width": 2581,
+    "height": 4424,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "a-flash-of-gold",
+    "title": "A flash of gold",
+    "alt": "A golden-backed woodpecker with a red crest sits on a bare branch.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 16,
+    "location": "Birdlife",
+    "position": "52% 32%",
+    "thumb": "./assets/photographs/a-flash-of-gold-thumb.webp",
+    "medium": "./assets/photographs/a-flash-of-gold-medium.webp",
+    "full": "./assets/photographs/a-flash-of-gold-full.jpg",
+    "width": 3301,
+    "height": 4780,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "quiet-company",
+    "title": "Quiet company",
+    "alt": "Two patterned ducks float together on blue water.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 17,
+    "location": "Birdlife",
+    "position": "43% 50%",
+    "thumb": "./assets/photographs/quiet-company-thumb.webp",
+    "medium": "./assets/photographs/quiet-company-medium.webp",
+    "full": "./assets/photographs/quiet-company-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "sunlit-pines",
+    "title": "Sunlit pines",
+    "alt": "A glossy blue-black bird with a curved bill perches among bright pine-like branches.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 18,
+    "location": "Birdlife",
+    "position": "65% 47%",
+    "thumb": "./assets/photographs/sunlit-pines-thumb.webp",
+    "medium": "./assets/photographs/sunlit-pines-medium.webp",
+    "full": "./assets/photographs/sunlit-pines-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "long-legged-stillness",
+    "title": "Long-legged stillness",
+    "alt": "A tall grey-and-white bird stands on a thick branch.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 19,
+    "location": "Birdlife",
+    "position": "64% 45%",
+    "thumb": "./assets/photographs/long-legged-stillness-thumb.webp",
+    "medium": "./assets/photographs/long-legged-stillness-medium.webp",
+    "full": "./assets/photographs/long-legged-stillness-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "forest-kingfisher",
+    "title": "Forest kingfisher",
+    "alt": "A green-blue kingfisher rests on a natural branch among dry twigs.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 20,
+    "location": "Birdlife",
+    "position": "53% 52%",
+    "thumb": "./assets/photographs/forest-kingfisher-thumb.webp",
+    "medium": "./assets/photographs/forest-kingfisher-medium.webp",
+    "full": "./assets/photographs/forest-kingfisher-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "a-note-in-the-canopy",
+    "title": "A note in the canopy",
+    "alt": "A crested bird with red cheek markings rests on a branch among leaves.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 21,
+    "location": "Birdlife",
+    "position": "47% 40%",
+    "thumb": "./assets/photographs/a-note-in-the-canopy-thumb.webp",
+    "medium": "./assets/photographs/a-note-in-the-canopy-medium.webp",
+    "full": "./assets/photographs/a-note-in-the-canopy-full.jpg",
+    "width": 3027,
+    "height": 3651,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "white-on-still-water",
+    "title": "White on still water",
+    "alt": "A white wading bird stands above its reflection in calm water.",
+    "categories": [
+      "birds"
+    ],
+    "collection": "birds",
+    "bird_order": 22,
+    "location": "Birdlife",
+    "position": "50% 45%",
+    "thumb": "./assets/photographs/white-on-still-water-thumb.webp",
+    "medium": "./assets/photographs/white-on-still-water-medium.webp",
+    "full": "./assets/photographs/white-on-still-water-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "birds",
+    "main_category": "birds"
+  },
+  {
+    "id": "bhopal-blue-arch",
+    "title": "Blue and ornament",
+    "alt": "An ornate carved arch surrounds a timber doorway beneath blue-painted palace walls.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Bhopal",
+    "position": "50% 40%",
+    "thumb": "./assets/photographs/bhopal-blue-arch-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/bhopal-blue-arch-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/bhopal-blue-arch-architecture-20261214-full.jpg",
+    "width": 5504,
+    "height": 8256,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "bhopal-carved-detail",
+    "title": "Carved in time",
+    "alt": "Floral relief and an arched niche decorate a weathered blue-and-white palace wall.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Bhopal",
+    "position": "50% 42%",
+    "thumb": "./assets/photographs/bhopal-carved-detail-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/bhopal-carved-detail-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/bhopal-carved-detail-architecture-20261214-full.jpg",
+    "width": 5504,
+    "height": 8256,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "bhopal-minarets",
+    "title": "Minarets above the lake",
+    "alt": "Two pink minarets and pale domes rise above trees beside the water.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Bhopal",
+    "position": "50% 42%",
+    "thumb": "./assets/photographs/bhopal-minarets-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/bhopal-minarets-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/bhopal-minarets-architecture-20261214-full.jpg",
+    "width": 5504,
+    "height": 8256,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "bhopal-lake-reflection",
+    "title": "Reflections of Bhopal",
+    "alt": "A mosque and its minarets reflect across a lake behind a dark foreground post.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Bhopal",
+    "position": "60% 48%",
+    "thumb": "./assets/photographs/bhopal-lake-reflection-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/bhopal-lake-reflection-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/bhopal-lake-reflection-architecture-20261214-full.jpg",
+    "width": 5504,
+    "height": 8256,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "bhopal-palace-facade",
+    "title": "A palace in layers",
+    "alt": "A weathered palace facade has an arched doorway beneath rows of balconies.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Bhopal",
+    "position": "50% 46%",
+    "thumb": "./assets/photographs/bhopal-palace-facade-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/bhopal-palace-facade-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/bhopal-palace-facade-architecture-20261214-full.jpg",
+    "width": 5504,
+    "height": 8256,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "city-frontage",
+    "title": "City frontage",
+    "alt": "The HMV shop facade rises above shoppers on a London street.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "London",
+    "thumb": "./assets/photographs/city-frontage-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/city-frontage-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/city-frontage-architecture-20261214-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "position": "50% 50%",
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "kelpies-sculptures",
+    "title": "Steel and sky",
+    "alt": "Two enormous steel horse-head sculptures stand beneath clouds with visitors below.",
+    "categories": [
+      "art",
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "Scotland",
+    "position": "50% 45%",
+    "thumb": "./assets/photographs/kelpies-sculptures-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/kelpies-sculptures-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/kelpies-sculptures-architecture-20261214-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "art",
+    "main_category": "architecture"
+  },
+  {
+    "id": "thames-at-dusk",
+    "title": "Thames after dusk",
+    "alt": "Illuminated buildings line the River Thames beneath a deep blue evening sky.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "London",
+    "position": "50% 48%",
+    "thumb": "./assets/photographs/thames-at-dusk-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/thames-at-dusk-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/thames-at-dusk-architecture-20261214-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "london-facades",
+    "title": "London facades",
+    "alt": "Red-brick and pale-stone facades with tall windows line a London shopping street.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "London",
+    "position": "50% 45%",
+    "thumb": "./assets/photographs/london-facades-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/london-facades-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/london-facades-architecture-20261214-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "light-under-glass",
+    "title": "Light under glass",
+    "alt": "Warmly lit shopfronts and ornate stonework frame a vaulted glass arcade after dark.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "London",
+    "thumb": "./assets/photographs/light-under-glass-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/light-under-glass-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/light-under-glass-architecture-20261214-full.jpg",
+    "width": 4000,
+    "height": 6000,
+    "position": "50% 48%",
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "tower-bridge-night",
+    "title": "Tower Bridge at night",
+    "alt": "The illuminated towers and suspension cables of Tower Bridge reflect in the river after dark.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "architecture",
+    "location": "London",
+    "position": "50% 48%",
+    "thumb": "./assets/photographs/tower-bridge-night-architecture-20261214-thumb.webp",
+    "medium": "./assets/photographs/tower-bridge-night-architecture-20261214-medium.webp",
+    "full": "./assets/photographs/tower-bridge-night-architecture-20261214-full.jpg",
+    "width": 6000,
+    "height": 4000,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  },
+  {
+    "id": "after-dark",
+    "title": "After dark",
+    "alt": "An illuminated contemporary building against the evening sky.",
+    "categories": [
+      "architecture"
+    ],
+    "collection": "archive",
+    "location": "Portfolio archive",
+    "thumb": "./assets/photographs/after-dark-thumb.webp",
+    "medium": "./assets/photographs/after-dark-medium.webp",
+    "full": "./assets/photographs/after-dark-full.jpg",
+    "width": 1800,
+    "height": 1200,
+    "primary_category": "architecture",
+    "main_category": "architecture"
+  }
+]
