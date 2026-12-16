@@ -1,0 +1,19 @@
+{
+  "release": "squirrel-20261216",
+  "collection": "bcc-selection",
+  "new_count": 1,
+  "refresh_count": 0,
+  "entries": [
+    {
+      "source": "Squirrel 01.jpg",
+      "sha256": "98b0710231e5d2ceb19447d774f3cf17ad35be0f7f60dcf86951c1c09e066a1f",
+      "id": "a-pause-on-the-log",
+      "action": "add",
+      "title": "A pause on the log",
+      "alt": "A striped squirrel pauses on a fallen log against a soft green background.",
+      "primary_category": "squirrels",
+      "has_embedded_watermark": true
+    }
+  ],
+  "omitted": []
+}

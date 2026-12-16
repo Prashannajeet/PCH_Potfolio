@@ -6,7 +6,7 @@ const catalog = JSON.parse(fs.readFileSync('assets/portfolio.json', 'utf8'));
 const items = catalog.map(photo => ({ dataset: { photoId: photo.id, categories: photo.categories.join(' '), collection: photo.collection }, hidden: false }));
 const documentEvents = {}, windowEvents = {};
 function button(key, level) { const states = {}; const badge = {}; return { dataset: { filter: key, level, emptyAware: level === 'sub' ? 'true' : undefined }, states, badge, classList: { toggle: (name, value) => { states[name] = value; } }, querySelector: () => badge, setAttribute() {}, addEventListener(name, fn) { this[name] = fn; } }; }
-const buttons = [button('all', 'all'), ...definitions.main_categories.map(key => button(key, 'main')), ...['wildlife', 'tigers', 'antelopes', 'leopards', 'elephants', 'jackals', 'deer', 'small-cats', 'architecture', 'art'].map(key => button(key, 'sub'))];
+const buttons = [button('all', 'all'), ...definitions.main_categories.map(key => button(key, 'main')), ...['wildlife', 'tigers', 'antelopes', 'leopards', 'elephants', 'jackals', 'deer', 'small-cats', 'squirrels', 'architecture', 'art'].map(key => button(key, 'sub'))];
 const groups = ['wildlife', 'architecture'].map(key => ({ dataset: { subcategoryFor: key }, hidden: true }));
 const count = {}, empty = {}, description = {};
 const nodes = { 'portfolio-grid': { querySelectorAll: () => items }, 'gallery-count': count, 'gallery-empty': empty, 'category-description': description, 'category-definitions': { textContent: JSON.stringify(definitions) }, 'portfolio': { scrollIntoView() {} } };
@@ -17,7 +17,7 @@ const shown = () => items.filter(item => !item.hidden);
 const select = key => { const target = buttons.find(b => b.dataset.filter === key); if (target) target.click(); else { location.hash = '#' + key; windowEvents.hashchange(); } };
 assert.deepEqual(buttons.filter(b => b.dataset.level === 'main').map(b => b.dataset.filter), ['wildlife', 'birds', 'landscape', 'architecture', 'portrait']);
 assert.ok(groups.every(group => group.hidden));
-for (const [key, expected] of Object.entries({ all: 65, wildlife: 23, tigers: 17, animals: 6, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 3, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
+for (const [key, expected] of Object.entries({ all: 66, wildlife: 24, tigers: 17, animals: 7, squirrels: 1, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 3, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
   select(key);
   assert.equal(shown().length, expected, key);
   assert.equal(new Set(shown().map(item => item.dataset.photoId)).size, expected);
@@ -28,11 +28,11 @@ for (const [key, expected] of Object.entries({ all: 65, wildlife: 23, tigers: 17
   if (key === 'architecture') assert.ok(shown().some(item => item.dataset.photoId === 'kelpies-sculptures'));
   if (key === 'art') assert.equal(shown()[0].dataset.photoId, 'kelpies-sculptures');
 }
-for (const [hash, expected] of Object.entries({ portraits: 3, landscapes: 0, 'other-animals': 6, sculpture: 1, naturals: 23, antilopes: 0 })) { location.hash = '#' + hash; windowEvents.hashchange(); assert.equal(shown().length, expected, hash); }
+for (const [hash, expected] of Object.entries({ portraits: 3, landscapes: 0, 'other-animals': 7, sculpture: 1, naturals: 24, antilopes: 0 })) { location.hash = '#' + hash; windowEvents.hashchange(); assert.equal(shown().length, expected, hash); }
 select('tigers');
 items.push({ dataset: { photoId: 'local-test-upload', categories: 'tigers wildlife', collection: 'uploads' }, hidden: false });
 documentEvents['portfolio:updated']();
 assert.equal(shown().length, 18);
-select('wildlife');assert.equal(shown().length, 24);
+select('wildlife');assert.equal(shown().length, 25);
 select('birds');assert.equal(shown().length, 27);
 console.log('Passed: five main categories, nested wildlife filters, independent Birds, counts, empty states, collection links, aliases and local uploads.');

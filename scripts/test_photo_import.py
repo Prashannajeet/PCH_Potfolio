@@ -90,7 +90,7 @@ class ImportTests(unittest.TestCase):
         assignments = json.loads((ROOT / 'partials/watermark-assignments.json').read_text())
         for photo in CATALOG:
             self.assertEqual(photo['has_embedded_watermark'], assignments[photo['id']])
-        self.assertEqual(sum(assignments.values()), 25)
+        self.assertEqual(sum(assignments.values()), 26)
         self.assertTrue(assignments['kingfishers-pause'])
         self.assertFalse(assignments['jackals-together'])
         self.assertIn('.photo-frame--embedded::after{content:none;display:none}', (ROOT / 'styles.css').read_text())
@@ -107,6 +107,14 @@ class ImportTests(unittest.TestCase):
             self.assertEqual(photo['categories'], ['portrait'])
             self.assertTrue(photo['has_embedded_watermark'])
         self.assertFalse({entry['sha256'] for entry in selection['omitted']} & {photo.get('source_sha256') for photo in CATALOG})
+
+    def test_squirrel_is_unique_wildlife_with_its_existing_logo(self):
+        selection = json.loads((ROOT / 'partials/photo-imports/squirrel-20261216.json').read_text())
+        entry = selection['entries'][0]
+        matches = [photo for photo in CATALOG if photo.get('source_sha256') == entry['sha256']]
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]['categories'], ['squirrels', 'animals', 'wildlife'])
+        self.assertTrue(matches[0]['has_embedded_watermark'])
 
 
 if __name__ == '__main__':

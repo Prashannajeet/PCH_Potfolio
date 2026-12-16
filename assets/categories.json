@@ -1,5 +1,5 @@
 {
-  "version": "faces-20261216",
+  "version": "squirrel-20261216",
   "main_categories": [
     "wildlife",
     "birds",
@@ -29,7 +29,7 @@
     },
     "animals": {
       "label": "Other wildlife",
-      "description": "Leopards, elephants, jackals, deer and smaller wild cats, excluding tigers and birds.",
+      "description": "Leopards, elephants, jackals, deer, smaller wild cats and squirrels, excluding tigers and birds.",
       "parent": "wildlife",
       "selectable": false
     },
@@ -94,6 +94,12 @@
       "description": "Deer, including sambar. Deer are distinct from antelopes.",
       "parent": "animals",
       "selectable": true
+    },
+    "squirrels": {
+      "label": "Squirrels",
+      "description": "Squirrels photographed in their natural surroundings.",
+      "parent": "animals",
+      "selectable": true
     }
   },
   "collections": {
@@ -103,7 +109,7 @@
     },
     "bcc-selection": {
       "label": "New wildlife photographs",
-      "description": "A new selection of tiger, jackal and deer photographs. Each remains in its own Wildlife subject group."
+      "description": "A selection of animal photographs, grouped by their subjects within Wildlife."
     },
     "portrait-studies": {
       "label": "Portrait studies",
@@ -120,6 +126,7 @@
     "elephants",
     "jackals",
     "deer",
-    "small-cats"
+    "small-cats",
+    "squirrels"
   ]
 }

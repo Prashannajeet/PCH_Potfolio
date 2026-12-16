@@ -530,6 +530,26 @@
     "has_embedded_watermark": false
   },
   {
+    "id": "a-pause-on-the-log",
+    "title": "A pause on the log",
+    "alt": "A striped squirrel pauses on a fallen log against a soft green background.",
+    "primary_category": "squirrels",
+    "collection": "bcc-selection",
+    "source_sha256": "98b0710231e5d2ceb19447d774f3cf17ad35be0f7f60dcf86951c1c09e066a1f",
+    "thumb": "./assets/photographs/a-pause-on-the-log-squirrel-20261216-thumb.webp",
+    "medium": "./assets/photographs/a-pause-on-the-log-squirrel-20261216-medium.webp",
+    "full": "./assets/photographs/a-pause-on-the-log-squirrel-20261216-full.jpg",
+    "width": 6652,
+    "height": 4435,
+    "has_embedded_watermark": true,
+    "main_category": "wildlife",
+    "categories": [
+      "squirrels",
+      "animals",
+      "wildlife"
+    ]
+  },
+  {
     "id": "kingfishers-pause",
     "title": "Kingfisher's pause",
     "alt": "A blue-and-orange kingfisher rests on a slender diagonal perch.",
