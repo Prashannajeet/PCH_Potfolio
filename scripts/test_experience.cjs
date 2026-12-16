@@ -1,22 +1,26 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-function scenario(reduced) {
-  function node(dataset = {}) { const states = new Set(); return { dataset, events: {}, attributes: {}, textContent: '', classList: { add: key => states.add(key), toggle: (key, value) => value ? states.add(key) : states.delete(key), contains: key => states.has(key) }, setAttribute(key, value) { this.attributes[key] = value; }, addEventListener(key, fn) { this.events[key] = fn; } }; }
+function scenario(reduced, quiet = false, hero = true, intersections = true) {
+  function node(dataset = {}) { const states = new Set(); return { dataset, style: { setProperty() {} }, events: {}, attributes: {}, textContent: '', classList: { add: key => states.add(key), toggle: (key, value) => value ? states.add(key) : states.delete(key), contains: key => states.has(key) }, setAttribute(key, value) { this.attributes[key] = value; }, addEventListener(key, fn) { this.events[key] = fn; } }; }
   const slides = ['Wildlife / The approach', "Birds / Kingfisher's pause", 'Architecture / Light under glass'].map(caption => node({ caption }));
   const buttons = slides.map((_, index) => node({ heroIndex: String(index) }));
-  const pause = node(), caption = node(), stage = node(), reveal = node(), body = node();
+  const pause = node(), caption = node(), stage = node(), reveal = node(), body = node(), motion = node(), position = node(), header = node(), progress = node();
   const listeners = {}, observers = [], timers = new Map(); let timerId = 0;
   const media = { matches: reduced, addEventListener: (_, fn) => { media.changed = fn; } };
-  const document = { hidden: false, body, querySelector: () => stage, querySelectorAll: selector => selector === '.reveal' ? [reveal] : selector === '[data-hero-slide]' ? slides : selector === '[data-hero-index]' ? buttons : [], getElementById: id => id === 'hero-pause' ? pause : id === 'hero-caption' ? caption : null, addEventListener: (key, fn) => { listeners[key] = fn; } };
+  const document = { hidden: false, body, documentElement: { scrollHeight: 3000 }, querySelector: selector => selector === '.hero-stage' ? hero ? stage : null : selector === '.site-header' ? header : null, querySelectorAll: selector => selector === '.reveal' ? [reveal] : selector === '[data-hero-slide]' ? slides : selector === '[data-hero-index]' ? buttons : [], getElementById: id => ({ 'hero-pause': pause, 'hero-caption': caption, 'motion-toggle': motion, 'hero-position': position, 'reading-progress': progress })[id] || null, addEventListener: (key, fn) => { listeners[key] = fn; }, dispatchEvent() {} };
   class Observer { constructor(callback) { this.callback = callback; observers.push(this); } observe(target) { this.target = target; this.callback([{ target, isIntersecting: true }]); } unobserve() {} }
-  vm.runInNewContext(fs.readFileSync('experience.js', 'utf8'), { window: { matchMedia: () => media, IntersectionObserver: Observer }, IntersectionObserver: Observer, document, setInterval: fn => { const id = ++timerId; timers.set(id, fn); return id; }, clearInterval: id => timers.delete(id) });
-  return { document, slides, buttons, pause, caption, stage, body, media, listeners, observers, timers };
+  const windowEvents = {}, frames = [], saved = new Map([['pp_motion_paused_v1', String(quiet)]]);
+  const window = { matchMedia: () => media, scrollY: 0, innerHeight: 1000, addEventListener: (key, fn) => { windowEvents[key] = fn; }, requestAnimationFrame: fn => frames.push(fn) };
+  if (intersections) window.IntersectionObserver = Observer;
+  vm.runInNewContext(fs.readFileSync('experience.js', 'utf8'), { window, IntersectionObserver: Observer, document, localStorage: { getItem: key => saved.get(key), setItem: (key, value) => saved.set(key, value) }, CustomEvent: class { constructor(type, options) { this.type = type; this.detail = options.detail; } }, setInterval: fn => { const id = ++timerId; timers.set(id, fn); return id; }, clearInterval: id => timers.delete(id) });
+  return { document, slides, buttons, pause, caption, stage, body, media, listeners, observers, timers, motion, position, header, progress, windowEvents, window, frames, saved, reveal };
 }
 const normal = scenario(false);
 assert.equal(normal.timers.size, 1);
 normal.buttons[1].events.click();
 assert.equal(normal.caption.textContent, "Birds / Kingfisher's pause");
+assert.equal(normal.position.textContent, '02 / 03');
 assert.equal(normal.slides[1].attributes['aria-hidden'], 'false');
 normal.pause.events.click();assert.equal(normal.timers.size, 0);assert.equal(normal.pause.textContent, 'Play');
 normal.pause.events.click();assert.equal(normal.timers.size, 1);
@@ -29,4 +33,27 @@ normal.media.matches = true;normal.media.changed();assert.equal(normal.timers.si
 const calm = scenario(true);
 assert.equal(calm.timers.size, 0);
 assert.equal(calm.body.classList.contains('motion-ready'), false);
-console.log('Passed: hero controls, pause/play, tab visibility, off-screen pause and reduced-motion defaults.');
+assert.equal(calm.body.classList.contains('motion-paused'), true);
+assert.equal(calm.motion.disabled, true);
+assert.equal(calm.pause.disabled, true);
+calm.buttons[2].events.click();assert.equal(calm.position.textContent, '03 / 03');
+assert.equal(calm.timers.size, 0, 'Manual slide selection cannot override reduced motion');
+const preference = scenario(false, true);
+assert.equal(preference.timers.size, 0);
+assert.equal(preference.motion.textContent, 'Enable motion');
+preference.motion.events.click();assert.equal(preference.timers.size, 1);
+assert.equal(preference.saved.get('pp_motion_paused_v1'), 'false');
+preference.motion.events.click();assert.equal(preference.timers.size, 0);
+let skipped = false, readyHandled = false;preference.windowEvents.pagereveal({ viewTransition: { ready: { catch() { readyHandled = true; } }, skipTransition() { skipped = true; } } });assert.equal(skipped, true);assert.equal(readyHandled, true);
+const portfolio = scenario(false, false, false);
+assert.equal(portfolio.motion.hidden, false, 'Motion controls work without a home-page slideshow');
+portfolio.motion.events.click();assert.equal(portfolio.body.classList.contains('motion-paused'), true);
+const fallback = scenario(false, false, false, false);
+assert.equal(fallback.reveal.classList.contains('is-visible'), true, 'Content stays visible without IntersectionObserver');
+const scrolling = scenario(false);
+scrolling.window.scrollY = 1000;scrolling.windowEvents.scroll();scrolling.windowEvents.scroll();
+assert.equal(scrolling.frames.length, 1, 'Scroll work is throttled to animation frames');
+scrolling.frames.shift()();
+assert.equal(scrolling.header.classList.contains('is-scrolled'), true);
+assert.equal(scrolling.progress.style.transform, 'scaleX(0.5)');
+console.log('Passed: hero controls and counter, pause/play, tab/off-screen pause, reduced motion, saved motion controls, no-observer fallback and throttled scroll progress.');

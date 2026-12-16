@@ -10,6 +10,8 @@
   const viewer = document.getElementById('lightbox');
   const previous = document.getElementById('previous-photo');
   const next = document.getElementById('next-photo');
+  const position = document.getElementById('lightbox-position');
+  const filterAnimations = new Map();
   let activeFilter = 'all';
   let openedItem = null;
   let originalTrigger = null;
@@ -29,8 +31,14 @@
     return (item.dataset.categories || '').split(' ').includes(value);
   }
 
-  function filter(value) {
+  function cancelFilterAnimations() {
+    filterAnimations.forEach(animation => animation.cancel());
+    filterAnimations.clear();
+  }
+
+  function filter(value, animate = false) {
     if (!grid || !buttons.length) return;
+    cancelFilterAnimations();
     activeFilter = value;
     const items = [...grid.querySelectorAll('.gallery-item')];
     let shown = 0;
@@ -59,6 +67,17 @@
       empty.hidden = shown !== 0;
       empty.textContent = info?.empty || 'No photographs in this collection yet.';
     }
+    if (animate && !window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches && !document.body?.classList.contains('motion-paused')) {
+      // Animate only the first screenful, not every image in a large collection.
+      items.filter(item => !item.hidden).slice(0, 12).forEach((item, index) => {
+        if (!item.animate) return;
+        const animation = item.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0)' }], {
+          duration: 420, delay: Math.min(index * 25, 125), easing: 'cubic-bezier(.22,1,.36,1)',
+        });
+        filterAnimations.set(item, animation);
+        animation.onfinish = () => { if (filterAnimations.get(item) === animation) filterAnimations.delete(item); };
+      });
+    }
   }
 
   function filterFromHash() {
@@ -72,13 +91,16 @@
   }
 
   buttons.forEach(button => button.addEventListener('click', () => {
-    filter(button.dataset.filter);
+    filter(button.dataset.filter, true);
     if (typeof history !== 'undefined' && location.hash !== '#site-editor') {
       const hash = button.dataset.filter === 'all' ? '' : '#' + button.dataset.filter;
       history.replaceState(null, '', location.pathname + location.search + hash);
     }
   }));
   document.addEventListener('portfolio:updated', () => filter(activeFilter));
+  document.addEventListener('portfolio:motion-change', event => {
+    if (!event.detail.enabled) cancelFilterAnimations();
+  });
   window.addEventListener('hashchange', filterFromHash);
   filter('all');
   filterFromHash();
@@ -99,6 +121,10 @@
   viewer?.addEventListener('photograph:opened', event => {
     if (!openedItem) originalTrigger = event.detail.item;
     openedItem = event.detail.item;
+    if (position) {
+      const photos = visiblePhotos();
+      position.textContent = `${String(photos.indexOf(openedItem) + 1).padStart(2, '0')} / ${String(photos.length).padStart(2, '0')}`;
+    }
   });
   viewer?.addEventListener('photograph:closed', () => {
     originalTrigger?.focus({ preventScroll: true });
