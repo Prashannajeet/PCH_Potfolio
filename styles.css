@@ -23,3 +23,11 @@
 .photo-frame--embedded::after{content:none;display:none}
 .editor-panel .photo-logo-option{display:flex;align-items:center;gap:10px;font-weight:400}
 .editor-panel .photo-logo-option input{width:18px;min-height:18px;flex:none}
+.photo-frame,.photo-frame img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.photo-frame img{-webkit-user-drag:none}
+.photo-frame::before{content:'';position:absolute;inset:0;z-index:2}
+.photo-rights-notice{position:fixed;z-index:110;bottom:24px;left:50%;transform:translateX(-50%);width:min(460px,calc(100% - 32px));padding:16px 20px;background:var(--paper,#f6f2ee);color:#10364b;border:1px solid #b7c7d0;box-shadow:0 8px 32px #061a2733;font-size:13px;line-height:1.6;text-align:center}
+.photo-rights-notice[hidden]{display:none}
+.photo-rights-notice p{margin:0}
+.photo-rights-notice a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.lightbox-active .photo-rights-notice{bottom:100px}

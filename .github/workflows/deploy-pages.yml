@@ -39,6 +39,13 @@ jobs:
           python scripts/build_portfolio_site.py
           python scripts/build_portfolio_public.py
 
+      - name: Check portfolio interactions
+        run: |
+          node scripts/test_gallery_categories.cjs
+          node scripts/test_editor_categories.cjs
+          node scripts/test_experience.cjs
+          node scripts/test_photo_protection.cjs
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:

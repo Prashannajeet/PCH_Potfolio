@@ -221,6 +221,7 @@ function makeGalleryItem(photo) {
   figure.dataset.embeddedWatermark = String(Boolean(photo.hasEmbeddedWatermark));
 
   const image = document.createElement("img");
+  image.draggable = false;
   image.src = photo.dataUrl;
   image.alt = `${categoryLabels[photo.category] || "Portfolio"} image ${photo.title}`;
 
@@ -626,3 +627,40 @@ if (lightbox) {
     }
   });
 }
+
+// These discourage casual saving; displayed images are not access-controlled.
+function protectPhotographs() {
+  const notice = document.getElementById("photo-rights-notice");
+  let noticeTimer;
+
+  function isPhotograph(target) {
+    return Boolean(target?.closest?.(".photo-frame") || target?.matches?.(".gallery-item"));
+  }
+
+  function showNotice() {
+    if (!notice) return;
+    notice.hidden = false;
+    clearTimeout(noticeTimer);
+    noticeTimer = setTimeout(() => { notice.hidden = true; }, 5000);
+  }
+
+  document.addEventListener("contextmenu", (event) => {
+    if (!isPhotograph(event.target)) return;
+    event.preventDefault();
+    showNotice();
+  });
+
+  document.addEventListener("dragstart", (event) => {
+    if (isPhotograph(event.target)) event.preventDefault();
+  });
+
+  document.addEventListener("copy", (event) => {
+    if (!isPhotograph(event.target)) return;
+    // Do not interfere with copying captions, contact details or other text.
+    if (window.getSelection()?.toString()) return;
+    event.preventDefault();
+    showNotice();
+  });
+}
+
+protectPhotographs();
