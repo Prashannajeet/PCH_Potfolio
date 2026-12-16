@@ -616,7 +616,7 @@
     "full": "./assets/photographs/the-long-tailed-lookout-full.jpg",
     "width": 2581,
     "height": 4424,
-    "has_embedded_watermark": false
+    "has_embedded_watermark": true
   },
   {
     "id": "a-flash-of-gold",
@@ -722,6 +722,19 @@
     "width": 6000,
     "height": 4000,
     "has_embedded_watermark": false
+  },
+  {
+    "id": "blue-on-the-wire",
+    "title": "Blue on the wire",
+    "alt": "A blue-and-orange kingfisher faces left on a diagonal wire against a soft green background.",
+    "collection": "birds",
+    "source_sha256": "f257f57250c606398fddf011df4d0dfe0c07c3602bbb2619def3e5350fa40651",
+    "thumb": "./assets/photographs/blue-on-the-wire-vanvihar-20261216-thumb.webp",
+    "medium": "./assets/photographs/blue-on-the-wire-vanvihar-20261216-medium.webp",
+    "full": "./assets/photographs/blue-on-the-wire-vanvihar-20261216-full.jpg",
+    "width": 2855,
+    "height": 3944,
+    "has_embedded_watermark": true
   },
   {
     "id": "bhopal-blue-arch",

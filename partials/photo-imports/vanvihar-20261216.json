@@ -1,0 +1,50 @@
+{
+  "release": "vanvihar-20261216",
+  "collection": "birds",
+  "new_count": 1,
+  "refresh_count": 0,
+  "entries": [
+    {
+      "source": "Common Kingfisher 02.jpg",
+      "sha256": "f257f57250c606398fddf011df4d0dfe0c07c3602bbb2619def3e5350fa40651",
+      "id": "blue-on-the-wire",
+      "action": "add",
+      "title": "Blue on the wire",
+      "alt": "A blue-and-orange kingfisher faces left on a diagonal wire against a soft green background.",
+      "primary_category": "birds",
+      "has_embedded_watermark": true
+    }
+  ],
+  "omitted": [
+    {
+      "source": "Coppersmith Barbet 01.jpg",
+      "sha256": "52664f5ac44428b92b7b3f0cbec880eff9a25c8475e4ae84f07cc4ca99ed77f5",
+      "existing_id": "red-crown",
+      "reason": "Already published in the Birds collection; retain the existing entry."
+    },
+    {
+      "source": "Flamrback Woodpecker 01.jpg",
+      "sha256": "0db405265109da630768a2f933427c7188b3eba296929bebb20933c63f0d2bfb",
+      "existing_id": "a-flash-of-gold",
+      "reason": "Already published in the Birds collection; retain the existing entry."
+    },
+    {
+      "source": "Kingfisher 01.jpg",
+      "sha256": "00224050cf0da17c7f5c1d11eb1460684b70ec49c4831dec3861a3085c540916",
+      "existing_id": "kingfishers-pause",
+      "reason": "Already published in the Birds collection; retain the existing entry."
+    },
+    {
+      "source": "Rufus Treepie 01.jpg",
+      "sha256": "424de2781602dd54a051eaf9c94fde5803ddd9f2e6a10dd0ec1423bce162e829",
+      "existing_id": "the-long-tailed-lookout",
+      "reason": "Already published in the Birds collection; retain the existing entry."
+    },
+    {
+      "source": "Kingfisher 02-2.jpg",
+      "sha256": "54dc266e7755178639a447b161d8fcd3d20bcd67cb382bd990a9bfa0c1538c49",
+      "use": "Common Kingfisher 02.jpg",
+      "reason": "Alternate crop/edit of the same rear-facing kingfisher photograph; retain the clearer source once."
+    }
+  ]
+}

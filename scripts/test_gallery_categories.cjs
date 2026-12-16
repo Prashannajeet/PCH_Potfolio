@@ -17,7 +17,7 @@ const shown = () => items.filter(item => !item.hidden);
 const select = key => { const target = buttons.find(b => b.dataset.filter === key); if (target) target.click(); else { location.hash = '#' + key; windowEvents.hashchange(); } };
 assert.deepEqual(buttons.filter(b => b.dataset.level === 'main').map(b => b.dataset.filter), ['wildlife', 'birds', 'landscape', 'architecture', 'portrait']);
 assert.ok(groups.every(group => group.hidden));
-for (const [key, expected] of Object.entries({ all: 66, wildlife: 24, tigers: 17, animals: 7, squirrels: 1, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 27, portrait: 3, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
+for (const [key, expected] of Object.entries({ all: 67, wildlife: 24, tigers: 17, animals: 7, squirrels: 1, jackals: 2, deer: 1, leopards: 1, elephants: 1, 'small-cats': 1, antelopes: 0, birds: 28, portrait: 3, landscape: 0, architecture: 12, art: 1, 'bandhavgarh-2026': 14 })) {
   select(key);
   assert.equal(shown().length, expected, key);
   assert.equal(new Set(shown().map(item => item.dataset.photoId)).size, expected);
@@ -34,5 +34,5 @@ items.push({ dataset: { photoId: 'local-test-upload', categories: 'tigers wildli
 documentEvents['portfolio:updated']();
 assert.equal(shown().length, 18);
 select('wildlife');assert.equal(shown().length, 25);
-select('birds');assert.equal(shown().length, 27);
+select('birds');assert.equal(shown().length, 28);
 console.log('Passed: five main categories, nested wildlife filters, independent Birds, counts, empty states, collection links, aliases and local uploads.');

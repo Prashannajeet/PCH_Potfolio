@@ -17,8 +17,8 @@ class CategoryTests(unittest.TestCase):
         self.assertEqual(MAIN_CATEGORIES, ['wildlife', 'birds', 'landscape', 'architecture', 'portrait'])
 
     def test_main_category_counts(self):
-        self.assertEqual(Counter(p['main_category'] for p in self.catalog), {'wildlife': 24, 'birds': 27, 'architecture': 12, 'portrait': 3})
-        self.assertEqual(len(self.catalog), 66)
+        self.assertEqual(Counter(p['main_category'] for p in self.catalog), {'wildlife': 24, 'birds': 28, 'architecture': 12, 'portrait': 3})
+        self.assertEqual(len(self.catalog), 67)
 
     def test_one_main_category_per_photo(self):
         for photo in self.catalog:

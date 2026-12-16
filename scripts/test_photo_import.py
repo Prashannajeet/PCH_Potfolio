@@ -90,8 +90,9 @@ class ImportTests(unittest.TestCase):
         assignments = json.loads((ROOT / 'partials/watermark-assignments.json').read_text())
         for photo in CATALOG:
             self.assertEqual(photo['has_embedded_watermark'], assignments[photo['id']])
-        self.assertEqual(sum(assignments.values()), 26)
+        self.assertEqual(sum(assignments.values()), 28)
         self.assertTrue(assignments['kingfishers-pause'])
+        self.assertTrue(assignments['the-long-tailed-lookout'])
         self.assertFalse(assignments['jackals-together'])
         self.assertIn('.photo-frame--embedded::after{content:none;display:none}', (ROOT / 'styles.css').read_text())
         self.assertIn("item.dataset.embeddedWatermark === 'true'", (ROOT / 'site.js').read_text())
@@ -115,6 +116,19 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(len(matches), 1)
         self.assertEqual(matches[0]['categories'], ['squirrels', 'animals', 'wildlife'])
         self.assertTrue(matches[0]['has_embedded_watermark'])
+
+    def test_vanvihar_adds_one_view_without_reimporting_existing_photos(self):
+        selection = json.loads((ROOT / 'partials/photo-imports/vanvihar-20261216.json').read_text())
+        self.assertEqual(len(selection['entries']), 1)
+        self.assertEqual(len(selection['omitted']), 5)
+        by_id = {photo['id']: photo for photo in CATALOG}
+        added = by_id[selection['entries'][0]['id']]
+        self.assertEqual(added['categories'], ['birds'])
+        self.assertTrue(added['has_embedded_watermark'])
+        self.assertEqual(sum(photo.get('source_sha256') == added['source_sha256'] for photo in CATALOG), 1)
+        for row in selection['omitted']:
+            if row.get('existing_id'):
+                self.assertEqual(by_id[row['existing_id']]['main_category'], 'birds')
 
 
 if __name__ == '__main__':

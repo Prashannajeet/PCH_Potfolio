@@ -41,7 +41,7 @@
   "eyes-in-the-branches": false,
   "skyward": true,
   "a-watchful-perch": false,
-  "the-long-tailed-lookout": false,
+  "the-long-tailed-lookout": true,
   "a-flash-of-gold": true,
   "quiet-company": false,
   "sunlit-pines": false,
@@ -64,5 +64,6 @@
   "quiet-expression-portrait": true,
   "food-stall-portrait": true,
   "tea-maker-portrait": true,
-  "a-pause-on-the-log": true
+  "a-pause-on-the-log": true,
+  "blue-on-the-wire": true
 }
